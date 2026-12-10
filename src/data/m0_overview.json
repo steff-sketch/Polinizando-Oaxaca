@@ -1,0 +1,186 @@
+{
+  "fuenteMeta": "Polinizando Oaxaca A.C. — Informe diagnóstico visual v2, Planeación estratégica-operativa-gobernanza e Informe integral de procuración (corte al 3 de diciembre de 2026; hoja del Sistema de Procuración al 27 nov / 3 dic 2026).",
+  "corteInformacion": "3 de diciembre de 2026",
+  "organizacion": {
+    "nombre": "Polinizando Oaxaca A.C.",
+    "constitucion": "10 de noviembre de 2022",
+    "inicioOperaciones": "30 de enero de 2023",
+    "territorio": [
+      "Chahuites",
+      "San Pedro Tapanatepec",
+      "Santo Domingo Zanatepec",
+      "San Francisco Ixhuatán",
+      "San Francisco del Mar"
+    ],
+    "ventanaCritica": "Floración apícola de diciembre a marzo vs. fumigación con malatión del programa fitosanitario de mango (40,000 ha, 2026)",
+    "historialEjecutado": [
+      { "anio": 2023, "montoMxn": 380000 },
+      { "anio": 2024, "montoMxn": 645000 },
+      { "anio": 2025, "montoMxn": 920000 }
+    ]
+  },
+  "cifrasAncla": {
+    "planTotalMxn": 3539944,
+    "confirmadoPlanMxn": 3145658,
+    "porcentajeConfirmado": 88.9,
+    "brechaTotalMxn": 394286,
+    "recibidoRealMxn": 0,
+    "proyectoMipOtorgadoMxn": 1743545,
+    "proyectoMipSolicitadoMxn": 2696840,
+    "proyectoMipDuracionMeses": 18,
+    "subvencion50Mxn": 1348420,
+    "ruffordMxn": 145125,
+    "globalEbaMxn": 250000,
+    "dobleConteoPotencialMxn": 395125,
+    "whitleyAnio1Mxn": 1285825,
+    "municipiosCount": 5,
+    "apicultoresMin": 150,
+    "apicultoresMax": 227,
+    "colmenasMin": 5850,
+    "colmenasMax": 8853,
+    "avisoPrevioHoras": 72
+  },
+  "seisCifrasHistoria": [
+    {
+      "valor": "61 %",
+      "etiqueta": "de la exportación regional de mango sale de San Pedro Tapanatepec",
+      "detalle": "59,980.2 toneladas (datos EMEX A.C., 2023-2024). Sede de Grupo Palenque; 91 % grandes productores.",
+      "fuenteIds": [13],
+      "grado": "B"
+    },
+    {
+      "valor": "5,850–8,853",
+      "etiqueta": "colmenas estimadas por orden de magnitud — no es un censo",
+      "detalle": "Cálculo indicativo basado en 150–227 apicultores y ~39 colmenas por apicultor (referencia 2017).",
+      "fuenteIds": [21, 11],
+      "grado": "C"
+    },
+    {
+      "valor": "0",
+      "etiqueta": "actores con monitoreo georreferenciado de mortandad: el vacío central",
+      "detalle": "Ninguna fila del mapa de actores cubre monitoreo sistemático georreferenciado ni mediación permanente.",
+      "fuenteIds": [21],
+      "grado": "B"
+    },
+    {
+      "valor": "72 h",
+      "etiqueta": "aviso previo del protocolo: la ventana para proteger colmenas",
+      "detalle": "Inferencia razonable: permite mover o proteger colmenas antes de aplicaciones fitosanitarias.",
+      "fuenteIds": [21],
+      "grado": "D"
+    },
+    {
+      "valor": "9 / 10",
+      "etiqueta": "escenarios de estrés que el núcleo C2 resiste o se adapta",
+      "detalle": "8 de 10 escenarios resisten o se adaptan; los 2 más disruptivos son rechazo de Sefader (E1) y cambio de insumo (E3).",
+      "fuenteIds": [21],
+      "grado": "D"
+    },
+    {
+      "valor": "$0",
+      "etiqueta": "desembolsado a la fecha: confirmado en plan no es dinero recibido",
+      "detalle": "Registrado en el Sistema de Procuración al 27 nov / 3 dic 2026: 88.9 % asignado en plan, $0 recibido.",
+      "fuenteIds": [20],
+      "grado": "A"
+    }
+  ],
+  "resumenAnual": [
+    {
+      "anio": "Año 1",
+      "clave": "ACT-01 a ACT-11 + ADM-01",
+      "requerido": 1623688,
+      "confirmadoPlan": 1402113,
+      "porcentajeConfirmado": 86.4,
+      "brecha": 221575,
+      "recibido": 0,
+      "nota": "Rufford $35,828 + Global EbA $80,460 + Whitley $1,285,825 (Whitley es asignación de planeación: convocatoria 2027 cerró 30 oct 2026, próximo ciclo 2028). Saldo inicial de caja equivale al costo exacto del Año 1, sin colchón.",
+      "semaforo": "ambar"
+    },
+    {
+      "anio": "Año 2",
+      "clave": "ACT-12 a ACT-15, ACT-19 + ADM-02",
+      "requerido": 1344391,
+      "confirmadoPlan": 1344391,
+      "porcentajeConfirmado": 100.0,
+      "brecha": 0,
+      "recibido": 0,
+      "nota": "Financiado al 100 % en el plan con el paquete otorgado del Proyecto MIP al 50 % ($1,348,420) + Rufford + Global EbA. ACT-19 está en $0 y marcada «Sin financiador asegurado».",
+      "semaforo": "verde"
+    },
+    {
+      "anio": "Año 3",
+      "clave": "ACT-16 a ACT-18 + ADM-03",
+      "requerido": 571865,
+      "confirmadoPlan": 399154,
+      "porcentajeConfirmado": 69.8,
+      "brecha": 172711,
+      "recibido": 0,
+      "nota": "ACT-16 ($121,659) y ACT-18 ($51,052) en rojo, sin financiador asegurado.",
+      "semaforo": "rojo"
+    }
+  ],
+  "responsablesReales": [
+    { "nombre": "Carlos López Montero", "rol": "Dirección Ejecutiva y Representante Legal", "estado": "Asignado" },
+    { "nombre": "Steffi Guadalupe Morales Castro", "rol": "Administración y Finanzas / Coordinación de Procuración", "estado": "Asignado" },
+    { "nombre": "Por contratar", "rol": "Responsable / Facilitación Territorial", "estado": "Por contratar" },
+    { "nombre": "Por contratar", "rol": "MEAL y Datos", "estado": "Por contratar" },
+    { "nombre": "Por contratar", "rol": "Técnico de Campo / MIP (Proyecto MIP)", "estado": "Por contratar" },
+    { "nombre": "Por definir", "rol": "Consejo / Patronato", "estado": "Por definir" },
+    { "nombre": "Por definir", "rol": "Asesoría Técnica Externa", "estado": "Por definir" },
+    { "nombre": "Por definir", "rol": "Enlace de Quejas", "estado": "Por definir" },
+    { "nombre": "Por definir", "rol": "Comunicación", "estado": "Por definir" }
+  ],
+  "alertasCriticas": [
+    {
+      "id": "recibido_cero",
+      "titulo": "Confirmado en plan ($3,145,658) ≠ Dinero recibido ($0)",
+      "detalle": "Por instrucción de la Dirección (27 nov 2026), «Confirmado» significa asignado en el plan de procuración, no convenio firmado ni desembolso recibido. A la fecha hay $0 recibidos.",
+      "severidad": "alta"
+    },
+    {
+      "id": "whitley_planeacion",
+      "titulo": "Whitley Fund for Nature ($1,285,825) es asignación de planeación",
+      "detalle": "La convocatoria 2027 cerró el 30 de octubre de 2026 y el próximo ciclo es 2028. No es convenio firmado ni postulación vigente para Año 1.",
+      "severidad": "alta"
+    },
+    {
+      "id": "doble_conteo",
+      "titulo": "Posible doble conteo de $395,125 (Rufford + Global EbA)",
+      "detalle": "Rufford ($145,125) y Global EbA ($250,000) aparecen tanto en Año 1 ($35,828 + $80,460) como dentro del paquete MIP de Años 2–3. Además, Global EbA no financia a México y Rufford otorga hasta GBP 7,000 a personas.",
+      "severidad": "alta"
+    },
+    {
+      "id": "testimonio_50",
+      "titulo": "Mortandad «hasta 50 %» es testimonio de 2017 (Categoría C)",
+      "detalle": "Consistente en prensa 2017–2026, sin medición oficial ni tasa representativa. Nunca se usa como meta ni como dato medido.",
+      "severidad": "media"
+    }
+  ],
+  "cadenaResumen": [
+    {
+      "paso": "PROBLEMA",
+      "etiqueta": "Coincidencia crítica",
+      "descripcion": "Malatión en 40,000 ha contra floración apícola dic–mar, en 5 municipios del oriente del Istmo."
+    },
+    {
+      "paso": "BASE",
+      "etiqueta": "Evidencia verificada y límites",
+      "descripcion": "Población 150–227 apicultores · Territorio: Tapanatepec 61 % · TDA asimétrico: mango sólido (B), miel hipotético (E)."
+    },
+    {
+      "paso": "VACÍO",
+      "etiqueta": "El hueco del mapa",
+      "descripcion": "Monitoreo georreferenciado de mortandad y mediación permanente: ningún actor los cubre."
+    },
+    {
+      "paso": "RESPUESTA",
+      "etiqueta": "Cinco componentes",
+      "descripcion": "C1 mediación · C2 monitoreo (núcleo) · C3 certificación · C4 MIP · C5 comercial (condicional)."
+    },
+    {
+      "paso": "IMPACTO",
+      "etiqueta": "Horizonte 5–10 años",
+      "descripcion": "Modelo documentado de convivencia agroecológica en el Istmo, con evidencia propia."
+    }
+  ]
+}

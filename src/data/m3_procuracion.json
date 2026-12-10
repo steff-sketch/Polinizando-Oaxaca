@@ -1,0 +1,545 @@
+{
+  "fuenteMeta": "Polinizando Oaxaca A.C. — Informe integral de procuración de fondos (págs. 36–55 del PDF; corte al 3 de diciembre de 2026).",
+  "calendario": {
+    "momentosTerritorio": [
+      {
+        "momento": "Dic – Mar (Floración)",
+        "territorio": "Floración apícola; coincide la fumigación del programa de mango. Máxima visibilidad del conflicto y de la solución.",
+        "procuracion": "Campaña de floración; contenidos de campo; captación y primeras donaciones; registro de incidentes."
+      },
+      {
+        "momento": "20 de mayo",
+        "territorio": "Día Mundial de las Abejas.",
+        "procuracion": "Momento de atracción: contenido, aliados y prensa local."
+      },
+      {
+        "momento": "Cosecha de mango",
+        "territorio": "El productor ve el resultado de la polinización en su cosecha.",
+        "procuracion": "Acercamiento a la Persona A con evidencia de temporada; testimonios y visitas de campo."
+      },
+      {
+        "momento": "Todo el año",
+        "territorio": "Operación del proyecto y de la mesa multiactor.",
+        "procuracion": "Reportes a donantes, seguimiento de convocatorias y aniversarios de cada donante."
+      }
+    ],
+    "cadenciaGestion": [
+      { "ritmo": "Cada lunes", "foco": "Revisión de gestión de la ruta: avances, registros pendientes y siguientes pasos por donante y oportunidad." },
+      { "ritmo": "Primer lunes del mes", "foco": "Riesgo e incrementos: qué relaciones están en riesgo y cuáles están listas para crecer." },
+      { "ritmo": "Trimestral", "foco": "Revisión MEAL del plan: metas por vía, brecha, semáforos y aprendizajes que ajustan el siguiente trimestre." }
+    ],
+    "campanaFloracion": {
+      "periodo": "1 al 14 de diciembre de 2026 (29 acciones del libro de gestión; nada enviado ni registrado aún al corte)",
+      "piezas": [
+        { "pieza": "Pieza 1", "fecha": "1 dic", "titulo": "Apertura de la floración: el momento del territorio." },
+        { "pieza": "Pieza 2", "fecha": "3 dic", "titulo": "«¿Qué significa que convivan?» mango y abejas." },
+        { "pieza": "Pieza 3", "fecha": "8 dic", "titulo": "«Lo que cuentan los productores»: testimonio atribuido." },
+        { "pieza": "Pieza 4", "fecha": "10 dic", "titulo": "«Floración en el Istmo: ven a verlo de cerca»." }
+      ],
+      "revisiones": [
+        "7 dic: revisión intermedia — qué pieza funcionó, qué contactos llegaron y qué se ajusta.",
+        "14 dic: cierre — registro completo en la hoja de donantes, gracias en 48 h y primer reporte a los 30 días para quien donó."
+      ],
+      "reglas": [
+        "El «hasta 50 %» solo aparece como testimonio atribuido.",
+        "La Pieza 4 no publica invitación sin fecha, hora y lugar reales: sin datos, sale solo la versión informativa.",
+        "Cada pieza trae variantes y un plan B si falta el enlace único."
+      ],
+      "cuatroDecisionesBloquean": [
+        { "numero": 1, "decision": "Confirmar formulario / enlace único y dato de pago real, probados.", "porQueBloquea": "Sin enlace no hay conversión ni activación de aliados." },
+        { "numero": 2, "decision": "Lista inicial de aliados que compartirán las piezas.", "porQueBloquea": "La atracción depende de terceros que ya tienen la confianza." },
+        { "numero": 3, "decision": "Estado de la donataria autorizada del SAT antes de ofrecer recibo deducible.", "porQueBloquea": "Ofrecer deducibilidad sin tenerla rompe la confianza." },
+        { "numero": 4, "decision": "Quién asume cada rol en diciembre.", "porQueBloquea": "La ruta exige respuesta en 24–48 h; sin responsable, se pierde." }
+      ]
+    },
+    "ventanasConvocatorias": [
+      {
+        "id": "WIN-CFH",
+        "financiadorHito": "CFH Foundation — nota de concepto",
+        "fechaLimite": "22 dic 2026",
+        "diasRestantesRef": 19,
+        "urgencia": "inmediata",
+        "estadoAl3Dic2026": "Ancla inmediata. Decisión pendiente: Escenario A, USD 23,000 (sobre presupuesto proyectado, validado por el portal) o Escenario B, USD 13,000 (sobre ejecutado 2025). Propuesta completa por invitación: 15 feb 2027. Total recaudado declarado: USD 0.",
+        "escenarios": "Escenario A: USD 23,000 | Escenario B: USD 13,000"
+      },
+      {
+        "id": "WIN-MJV",
+        "financiadorHito": "Monarch Depot / MJV (FIN-29)",
+        "fechaLimite": "31 ene 2027",
+        "diasRestantesRef": 59,
+        "urgencia": "proxima",
+        "estadoAl3Dic2026": "Hasta USD 3,000. Exige ser socio MJV o colaborador invitado y prioriza la red ferroviaria CPKC: encaje débil con el Istmo; es jardín monarca, no el programa MIP central."
+      },
+      {
+        "id": "WIN-AMANDA",
+        "financiadorHito": "Premio Amanda Rimoch (FIN-26)",
+        "fechaLimite": "19 mar 2027",
+        "diasRestantesRef": 106,
+        "urgencia": "proxima",
+        "estadoAl3Dic2026": "$175,000 MXN. La guía oficial pide recibo deducible vigente: confirmar la donataria autorizada SAT antes de postular."
+      },
+      {
+        "id": "WIN-PPD",
+        "financiadorHito": "PPD-GEF Fase 8",
+        "fechaLimite": "Corte 30 mar 2027",
+        "diasRestantesRef": 117,
+        "urgencia": "proxima",
+        "estadoAl3Dic2026": "Abierta, pero la elegibilidad geográfica del Istmo está por confirmar: sus paisajes en Oaxaca son Mixteca Árida y Sierras. Consulta aún no enviada."
+      },
+      {
+        "id": "WIN-FAHHO",
+        "financiadorHito": "Home Runs FAHHO",
+        "fechaLimite": "Por ciclo",
+        "diasRestantesRef": null,
+        "urgencia": "por_ciclo",
+        "estadoAl3Dic2026": "Exige donataria autorizada del SAT: el trámite previo estratégico de la organización."
+      },
+      {
+        "id": "WIN-WHITLEY",
+        "financiadorHito": "Whitley Fund for Nature",
+        "fechaLimite": "Ciclo 2028",
+        "diasRestantesRef": null,
+        "urgencia": "ciclo_2028",
+        "estadoAl3Dic2026": "La convocatoria 2027 cerró el 30 oct 2026. Lo registrado en la hoja ($1,285,825 Año 1) es asignación de planeación, no postulación ni confirmación del financiador."
+      }
+    ],
+    "reglaCalendario": "Ninguna ventana se trabaja a última hora: cada oportunidad del pipeline (hoja 09) tiene responsable, siguiente paso y fecha. La actualización diaria de financiadores verifica cierres y elegibilidad en fuentes oficiales antes de registrar cualquier FIN nuevo en la hoja 08."
+  },
+  "proyectoMip": {
+    "titulo": "Transición Agroecológica y Manejo Integrado de Plagas (MIP) en Mango",
+    "formato": "Formato de Presentación de Propuesta Técnica, estilo USAID / FHI 360",
+    "fechaFirma": "17 de noviembre de 2026",
+    "marcoCumplimiento": "2 CFR 200; costos indirectos al 10 % de minimis",
+    "duracionMeses": 18,
+    "solicitadoMxn": 2696840,
+    "otorgadoMxn": 1743545,
+    "promedioMensualMxn": 96864,
+    "aproxUsd": 99631,
+    "tipoCambioRef": 17.50,
+    "fuentesPaquete": [
+      { "fuente": "Subvención 50 %", "montoMxn": 1348420, "nota": "Mitad del paquete otorgado sobre lo solicitado." },
+      { "fuente": "Global EbA Fund", "montoMxn": 250000, "nota": "Alerta: figura por instrucción de Dirección; en anexo era fuente prevista y Global EbA no financia a México." },
+      { "fuente": "The Rufford Foundation", "montoMxn": 145125, "nota": "Alerta: otorga hasta GBP 7,000 a personas; comparte posible doble conteo con Año 1." }
+    ],
+    "objetivos": [
+      { "clave": "OE1", "titulo": "Gobernanza", "detalle": "Mesa de Diálogo Multiactor, censo de actores y Protocolo de Convivencia y Aviso Preventivo entre apicultura y producción de mango." },
+      { "clave": "OE2", "titulo": "Monitoreo", "detalle": "Monitoreo georreferenciado, red comunitaria de monitores locales e informes técnicos de línea base y seguimiento." },
+      { "clave": "OE3", "titulo": "MIP en mango", "detalle": "Parcelas demostrativas, escuelas de campo, red de alerta temprana y estudio de factibilidad comercial." }
+    ],
+    "desglosePresupuesto": [
+      { "categoria": "Personal (sueldos + prestaciones 15 %)", "montoMxn": 806265, "porcentaje": 46.2 },
+      { "categoria": "OE2 · Monitoreo georreferenciado", "montoMxn": 232822, "porcentaje": 13.4 },
+      { "categoria": "OE3 · MIP en mango", "montoMxn": 225337, "porcentaje": 12.9 },
+      { "categoria": "Costos indirectos (10 % de minimis sobre MTDC)", "montoMxn": 156153, "porcentaje": 9.0 },
+      { "categoria": "OE1 · Gobernanza territorial", "montoMxn": 109491, "porcentaje": 6.3 },
+      { "categoria": "Operación del proyecto", "montoMxn": 99172, "porcentaje": 5.7 },
+      { "categoria": "Contingencia (5 %)", "montoMxn": 75590, "porcentaje": 4.3 },
+      { "categoria": "Monitoreo, evaluación y cierre + Comunicación", "montoMxn": 38715, "porcentaje": 2.3 }
+    ],
+    "lecturaHonestaFuentes": "Rufford y Global EbA figuran como parte del paquete otorgado por instrucción de la Dirección. En el anexo organizacional eran fuentes previstas: Global EbA no financia a México y Rufford otorga hasta GBP 7,000 a personas. Si no se confirman, el total baja a $1,348,420 y habría que recortar cerca de otro 23 %. Esta misma advertencia explica el posible doble conteo de $395,125 con el Año 1 del Sistema.",
+    "ajusteAlcance": [
+      { "meta": "Parcelas demostrativas MIP", "original": "10", "ajustada": "5" },
+      { "meta": "Sesiones de la Mesa Multiactor", "original": "6", "ajustada": "4" },
+      { "meta": "Monitores locales capacitados y equipados", "original": "25", "ajustada": "17" },
+      { "meta": "Salidas de verificación en campo", "original": "5", "ajustada": "4" },
+      { "meta": "Escuelas de campo", "original": "4", "ajustada": "2" },
+      { "meta": "Productores directos", "original": "200", "ajustada": "140 (propuesta por validar)" },
+      { "meta": "Participación femenina", "original": "Al menos 35 %", "ajustada": "Se mantiene: al menos 35 %" }
+    ],
+    "ajusteLoePersonal": [
+      { "puesto": "Director Ejecutivo (Carlos López Montero)", "originalPct": 25, "ajustadoPct": 16 },
+      { "puesto": "Coordinadora de Procuración y Admón. (Steffi G. Morales Castro)", "originalPct": 50, "ajustadoPct": 32 },
+      { "puesto": "Especialista MIP (Por contratar)", "originalPct": 100, "ajustadoPct": 64 },
+      { "puesto": "MEAL y Datos (Por contratar)", "originalPct": 100, "ajustadoPct": 64 },
+      { "puesto": "Técnico de Campo (Por contratar)", "originalPct": 100, "ajustadoPct": 64 }
+    ],
+    "banderasDetectadas": [
+      "El formato dice «24 meses», pero el máximo permitido es 18: se trabaja a 18 meses.",
+      "El RFC XAXX010101000 es genérico de ejemplo: sustituir por el RFC real antes de presentar.",
+      "Tres puestos «por contratar» están costeados desde el mes 1."
+    ],
+    "queSigue": "Reescribir las metas del formato al alcance financiado (140 productores, 17 monitores, 5 parcelas) o buscar el cofinanciamiento que permita recuperar las originales. Presentar las metas viejas con el presupuesto nuevo sería prometer lo que no está pagado."
+  },
+  "buyerPersonas": {
+    "pasosMetodologicos": [
+      "Paso 1: Preguntas clave por segmento",
+      "Paso 2: Segmentación por motivación",
+      "Paso 3: Síntesis de cada perfil",
+      "Paso 4: Ficha gráfica por persona",
+      "Paso 5: Validación con donantes reales"
+    ],
+    "notaHipotesis": "HIPÓTESIS DE TRABAJO — NO SON DATOS MEDIDOS. Arquetipos de rol (no personas reales). Montos-tipo orientativos a validar con entrevistas y con la hoja de donantes del Sistema, hoy aún vacía ($0).",
+    "arquetipos": [
+      {
+        "id": "A",
+        "nombre": "Empresario agroindustrial del mango",
+        "subtitulo": "Montos mayores de una sola vez",
+        "donaPor": "Continuidad productiva",
+        "pruebaExige": "Resultados medibles: parcelas, protocolo, informes técnicos",
+        "canal": "Relación directa, visita de campo",
+        "montoTipoTexto": "$5,000+ una vez (hipótesis)",
+        "montoHipotesisBaseMxn": 5000,
+        "periodicidad": "unica",
+        "objecionTipica": "«¿Y la deducibilidad?»",
+        "frase": "«Sin polinización no hay cosecha. Si esto reduce el conflicto y se puede medir, yo entro — y necesito que sea deducible.»",
+        "queBusca": [
+          "Seguridad de polinización para su producción en el Istmo y Oaxaca.",
+          "Menos conflicto entre el calendario de fumigación y la floración.",
+          "Resultados medibles: parcelas, protocolo, informes técnicos.",
+          "Trato directo y visita de campo, no mensajes masivos."
+        ],
+        "comoSeLeHabla": [
+          "Con el Proyecto MIP como oferta: costeado, con metas y cumplimiento 2 CFR 200.",
+          "En temporada de cosecha, con la evidencia de la temporada anterior.",
+          "Sin prometer deducibilidad mientras la donataria esté en trámite."
+        ],
+        "lugarEnElPlan": "Perfil de montos mayores de una sola vez y puente hacia otros productores; su ruta se cuida de forma personal, con reporte a los 30 días y rendición por temporada."
+      },
+      {
+        "id": "B",
+        "nombre": "Consumidora consciente de miel y agroecología",
+        "subtitulo": "Base de donantes recurrentes (Vía 2)",
+        "donaPor": "Conexión emocional",
+        "pruebaExige": "Historias verificables",
+        "canal": "Redes sociales, video corto (30 s)",
+        "montoTipoTexto": "$100–$500 / mes recurrente (hipótesis)",
+        "montoHipotesisBaseMxn": 250,
+        "periodicidad": "mensual",
+        "objecionTipica": "«¿En qué se usó?»",
+        "frase": "Oaxaca y CDMX. Dona poco pero cada mes cuando ve abejas, miel y territorio en historias cortas y verificables.",
+        "queBusca": [
+          "Descubre en redes sociales y video corto.",
+          "Historias verificables sobre abejas, miel y territorio.",
+          "Reporte breve y visual que muestre el destino real del dinero."
+        ],
+        "comoSeLeHabla": [
+          "Video de 30 segundos y reporte visual breve.",
+          "Transparencia clara de en qué se usó su aportación mensual."
+        ],
+        "lugarEnElPlan": "Es la base de la Vía 2 del plan: donantes recurrentes por persona (hipótesis: 15–25 en Año 1, 40–60 en Año 2, 80–120 en Año 3)."
+      },
+      {
+        "id": "C",
+        "nombre": "Diáspora oaxaqueña en Estados Unidos",
+        "subtitulo": "Vínculo de identidad y origen",
+        "donaPor": "Identidad y orgullo",
+        "pruebaExige": "Reporte que llega a su familia (foto, reporte y nombre del lugar)",
+        "canal": "WhatsApp y Facebook",
+        "montoTipoTexto": "Donativo único en USD (hipótesis)",
+        "montoHipotesisBaseMxn": 1000,
+        "periodicidad": "unica",
+        "objecionTipica": "«¿Llega de verdad?»",
+        "frase": "Dona por identidad y pertenencia: un donativo único en USD que conecta con su lugar de origen.",
+        "queBusca": [
+          "Ver que el donativo llega a su comunidad: foto, reporte y nombre del lugar.",
+          "Puente de confianza a través de la familia que sigue en Oaxaca."
+        ],
+        "comoSeLeHabla": [
+          "Mensaje directo por WhatsApp y Facebook reenviable a su familia.",
+          "Momento clave: la floración y las fechas de su comunidad."
+        ],
+        "lugarEnElPlan": "Aporta donativos únicos en fechas comunitarias y de floración, multiplicables mediante redes familiares."
+      }
+    ]
+  },
+  "rutaDonante": {
+    "notaLimite": "MARCO DE GESTIÓN — NO ES MEDICIÓN DE POLINIZANDO. La hoja de donantes del Sistema aún está vacía: no hay todavía tasas propias de retención ni de recomendación. Las primeras cifras reales saldrán de la campaña de floración de diciembre si se registra todo.",
+    "etapas": [
+      {
+        "numero": 1,
+        "etapa": "Atracción",
+        "quePiensa": "«¿Esto tiene que ver conmigo?»",
+        "metricaGestion": "Contactos nuevos registrados",
+        "registroSistema": "Alta en la hoja de donantes, con canal de origen.",
+        "senalAvance": "Contacto registrado con canal y persona",
+        "riesgoAbandono": "Alcance sin registro",
+        "tasaConversionHipotesisDefault": 100
+      },
+      {
+        "numero": 2,
+        "etapa": "Convencimiento",
+        "quePiensa": "«¿Puedo confiar?»",
+        "metricaGestion": "Conversión a primera donación",
+        "registroSistema": "Primera donación y su campaña de origen.",
+        "senalAvance": "Primera donación completada",
+        "riesgoAbandono": "Dudas sin respuesta en 24–48 h",
+        "tasaConversionHipotesisDefault": 15
+      },
+      {
+        "numero": 3,
+        "etapa": "Retención",
+        "quePiensa": "«¿Valió la pena?»",
+        "metricaGestion": "Segunda donación / tasa de retención",
+        "registroSistema": "Gracias 48 h y reporte 30 días marcados como cumplidos.",
+        "senalAvance": "Segunda donación confirmada",
+        "riesgoAbandono": "Silencio tras donar",
+        "tasaConversionHipotesisDefault": 40
+      },
+      {
+        "numero": 4,
+        "etapa": "Incremento",
+        "quePiensa": "«¿Qué más se logra si doy más?»",
+        "metricaGestion": "Monto medio y paso a recurrente",
+        "registroSistema": "Historial de montos y nueva periodicidad.",
+        "senalAvance": "Paso a aportación recurrente o mayor monto",
+        "riesgoAbandono": "Pedir antes de reportar",
+        "tasaConversionHipotesisDefault": 25
+      },
+      {
+        "numero": 5,
+        "etapa": "Recomendación",
+        "quePiensa": "«Esto vale la pena compartirlo.»",
+        "metricaGestion": "% de donantes llegados por recomendación",
+        "registroSistema": "Campo «Recomendado por» — sin él, la etapa es invisible.",
+        "senalAvance": "Nuevo contacto referido con campo «Recomendado por»",
+        "riesgoAbandono": "No dar nada fácil de compartir",
+        "tasaConversionHipotesisDefault": 20
+      }
+    ],
+    "momentosNoNegociables": [
+      { "momento": "Bienvenida", "plazo": "24 h", "queOcurre": "Primer contacto tras el registro o la primera señal de interés." },
+      { "momento": "Gracias por la donación", "plazo": "48 h", "queOcurre": "Agradecimiento personal, no automático-genérico, con el destino del donativo." },
+      { "momento": "Primer reporte", "plazo": "30 días", "queOcurre": "Qué se hizo con su dinero, en el formato de su persona: técnico, visual o familiar." },
+      { "momento": "Recordatorio recurrente", "plazo": "3 días antes", "queOcurre": "Aviso previo al cargo o a la fecha de su donación mensual." },
+      { "momento": "Campaña de floración", "plazo": "Dic – Mar", "queOcurre": "La ventana anual de atracción e incremento: el territorio habla solo." }
+    ],
+    "escaleraPeldaños": [
+      "1. Primera donación",
+      "2. Segunda donación",
+      "3. Donante recurrente",
+      "4. Donante que incrementa",
+      "5. Embajador que recomienda"
+    ],
+    "efectoCompuesto": "Quien llega recomendado entra pre-convencido: la confianza la presta quien recomienda. Base teórica: Sargeant y Shang (stewardship y pirámide del donante)."
+  },
+  "sistemaProcuracion": {
+    "totalPestanias": 24,
+    "notaConfidencialidad": "Los datos de contacto solo se muestran donde el PDF los publica; los campos y registros internos no publicados en el PDF permanecen en blanco para resguardo y fidelidad documental.",
+    "bloquesPestanias": [
+      { "bloque": "Configurar", "descripcion": "01 Configuración: áreas, temáticas, responsables, categorías y unidades (colmena, apiario, hectárea, muestra, jornada). Indirectos institucionales: 30 %." },
+      { "bloque": "Planear", "descripcion": "02 Objetivos (OE-01 a OE-06) y POA de los Años 1, 2 y 3, con actividades ACT y administrativas ADM." },
+      { "bloque": "Financiar", "descripcion": "05 Presupuesto, 06 Asignaciones por fuente, 07 Brecha, 08 CRM de financiadores y 09 Pipeline de oportunidades." },
+      { "bloque": "Ejecutar", "descripcion": "Convenios, ingresos, egresos y flujo de caja: el paso de lo asignado a lo efectivamente recibido y gastado ($0 recibidos hoy)." },
+      { "bloque": "Medir", "descripcion": "Reportes, MEAL con indicadores KPI y semáforos, y tablero de dirección para decidir con la foto completa." },
+      { "bloque": "Relacionar", "descripcion": "Hoja de donantes individuales donde se registra la ruta completa, incluido el campo «Recomendado por»." }
+    ],
+    "resumenOperativo": {
+      "financiadoresCrm": 30,
+      "oportunidadesPipeline": 20,
+      "asignacionesRegistradas": 54
+    },
+    "decisionesPendientes": [
+      { "pieza": "CFH — la decisión de diciembre", "queDecide": "Nota de concepto al 22 dic 2026. Portal pide presupuesto proyectado (Escenario A: USD 23,000); Escenario B: USD 13,000 (ejecutado 2025). Falta elegir escenario, confirmar % esfuerzo líderes, reescribir impacto y crear cuenta." },
+      { "pieza": "Donataria autorizada SAT", "queDecide": "En trámite. Requisito de Home Runs FAHHO, Persona A y Premio Amanda Rimoch: el trámite previo que más ventanas abre." },
+      { "pieza": "Actualización diaria", "queDecide": "Cada día se verifican convocatorias en fuentes oficiales; lo que no encaja por geografía, tema o requisito se descarta con motivo registrado, no se fuerza." }
+    ],
+    "tresViasRecaudacion": [
+      { "via": "Vía 1", "titulo": "Grandes donantes", "detalle": "Pipeline de 11 grandes donantes con valor ponderado de $315,520 (hipótesis de ponderación). CFH ancla; PPD-GEF, Home Runs y Whitley 2028 dan ruta de crecimiento.", "valorReferenciaHipotesis": "$315,520 ponderado (hipótesis)" },
+      { "via": "Vía 2", "titulo": "Recurrentes por persona", "detalle": "Escenarios-hipótesis de base recurrente: 15–25 personas Año 1, 40–60 Año 2 y 80–120 Año 3. Metas a validar con la campaña, no datos.", "valorReferenciaHipotesis": "15–25 / 40–60 / 80–120 personas (hipótesis)" },
+      { "via": "Vía 3", "titulo": "Campañas", "detalle": "6 campañas alineadas al ciclo mango-abejas con metas-hipótesis que suman $185,000 y 95 donantes. Recomendación se mide por % de llegados por recomendación.", "valorReferenciaHipotesis": "$185,000 · 95 donantes (hipótesis)" }
+    ],
+    "pestaniasCatalogo": [
+      { "id": "00_LEEME", "nombre": "00_LEEME", "bloque": "Configurar", "proposito": "Guía de uso, reglas de registro y control de versiones del libro.", "registrosClave": "Estructura de 24 pestañas" },
+      { "id": "01_CONFIGURACION", "nombre": "01_CONFIGURACION", "bloque": "Configurar", "proposito": "Catálogos maestros: 8 áreas, temáticas, responsables reales, categorías y unidades.", "registrosClave": "Indirectos institucionales: 30 % · Unidades: colmena, apiario, hectárea, muestra, jornada" },
+      { "id": "02_OBJETIVOS", "nombre": "02_OBJETIVOS", "bloque": "Planear", "proposito": "Objetivos estratégicos OE-01 a OE-06 y vinculación con indicadores.", "registrosClave": "6 objetivos estratégicos" },
+      { "id": "03_POA_ANIO1", "nombre": "03_POA1", "bloque": "Planear", "proposito": "Plan Operativo Anual Año 1 (ACT-01 a ACT-11 + ADM-01).", "registrosClave": "$1,623,688 requerido · $1,402,113 confirmado en plan · $221,575 brecha" },
+      { "id": "04_POA_ANIO2", "nombre": "04_POA2", "bloque": "Planear", "proposito": "Plan Operativo Anual Año 2 (ACT-12 a ACT-15, ACT-19 + ADM-02).", "registrosClave": "$1,344,391 requerido · 100 % en plan · ACT-19 en $0 sin financiador" },
+      { "id": "04B_POA_ANIO3", "nombre": "04B_POA3", "bloque": "Planear", "proposito": "Plan Operativo Anual Año 3 (ACT-16 a ACT-18 + ADM-03).", "registrosClave": "$571,865 requerido · $399,154 en plan · $172,711 brecha" },
+      { "id": "05_PRESUPUESTO", "nombre": "05_PRESUPUESTO", "bloque": "Financiar", "proposito": "Consolidado plurianual 2026–2028 por categoría y línea.", "registrosClave": "$3,539,944 MXN totales" },
+      { "id": "06_ASIGNACIONES", "nombre": "06_ASIGNACIONES", "bloque": "Financiar", "proposito": "Distribución peso a peso entre fuente de financiamiento y línea del POA.", "registrosClave": "54+ asignaciones registradas con control en OK" },
+      { "id": "07_BRECHA", "nombre": "07_BRECHA", "bloque": "Financiar", "proposito": "Cálculo de brechas por año y alerta de doble conteo Rufford / Global EbA.", "registrosClave": "Brecha total $394,286 · Doble conteo potencial $395,125" },
+      { "id": "08_CRM_FINANCIADORES", "nombre": "08_CRM_FINANCIADORES", "bloque": "Financiar", "proposito": "Directorio de 30 financiadores institucionales (FIN-01 a FIN-30).", "registrosClave": "30 financiadores (contacto verificado en fuente oficial)" },
+      { "id": "09_PIPELINE", "nombre": "09_PIPELINE", "bloque": "Financiar", "proposito": "Seguimiento de 20 oportunidades activas con responsable, siguiente paso y fecha.", "registrosClave": "20 oportunidades · Priorizada CFH · En verificación PPD-GEF" },
+      { "id": "10_PROPUESTAS", "nombre": "10_PROPUESTAS", "bloque": "Financiar", "proposito": "Control de notas de concepto y propuestas técnicas enviadas.", "registrosClave": "Proyecto MIP firmado 17 nov 2026 · Nota CFH 22 dic 2026" },
+      { "id": "11_CONVENIOS", "nombre": "11_CONVENIOS", "bloque": "Ejecutar", "proposito": "Registro de convenios firmados y compromisos contractuales.", "registrosClave": "$0 en convenios firmados a la fecha" },
+      { "id": "12_INGRESOS", "nombre": "12_INGRESOS", "bloque": "Ejecutar", "proposito": "Conciliación entre asignado en plan ($3,145,658) y desembolso real ($0).", "registrosClave": "Semáforo de desembolsos en rojo · $0 recibidos" },
+      { "id": "13_EGRESOS", "nombre": "13_EGRESOS", "bloque": "Ejecutar", "proposito": "Libro de gastos ejecutados por proyecto y actividad.", "registrosClave": "Historial 2023 ($380k), 2024 ($645k), 2025 ($920k)" },
+      { "id": "14_FLUJO_CAJA", "nombre": "14_FLUJO_CAJA", "bloque": "Ejecutar", "proposito": "Proyección de liquidez y saldo inicial de caja.", "registrosClave": "Saldo inicial Año 1 $1,623,688 = costo exacto sin colchón" },
+      { "id": "15_REPORTES", "nombre": "15_REPORTES", "bloque": "Medir", "proposito": "Calendario de reportes narrativos y financieros a donantes.", "registrosClave": "Corte 3 dic 2026" },
+      { "id": "16_DONANTES_INDIV", "nombre": "16_DONANTES_INDIVIDUALES", "bloque": "Relacionar", "proposito": "Registro de ruta completa de donantes individuales y campo «Recomendado por».", "registrosClave": "Hoja vacía al 3 dic 2026 (pendiente campaña floración)" },
+      { "id": "17_MEAL_INDICADORES", "nombre": "17_MEAL_INDICADORES", "bloque": "Medir", "proposito": "KPI-E01 a E08 con semáforos y regla de línea base.", "registrosClave": "8 KPIs en rojo/sin valor hasta medir línea base" },
+      { "id": "18_RIESGOS_MEAL", "nombre": "18_RIESGOS_MEAL", "bloque": "Medir", "proposito": "Registro trimestral de desviaciones, causas y ajustes.", "registrosClave": "Ciclo trimestral" },
+      { "id": "19_CAMPANAS", "nombre": "19_CAMPANAS", "bloque": "Relacionar", "proposito": "6 campañas alineadas al ciclo mango-abejas y campaña 1–14 dic.", "registrosClave": "$185,000 y 95 donantes (metas-hipótesis)" },
+      { "id": "20_TABLERO_DIRECCION", "nombre": "20_TABLERO_DIRECCION", "bloque": "Medir", "proposito": "Vista ejecutiva consolidada para Carlos López Montero y Steffi Morales Castro.", "registrosClave": "88.9 % plan · $0 recibido" },
+      { "id": "21_DICCIONARIO_DATOS", "nombre": "21_DICCIONARIO_DATOS", "bloque": "Configurar", "proposito": "Definición de campos, reglas de anonimización y validaciones.", "registrosClave": "24 pestañas documentadas (00 a 21 + hojas auxiliares POA)" }
+    ],
+    "crmFinanciadores": [
+      {
+        "id": "FIN-26",
+        "nombre": "Premio Amanda Rimoch",
+        "tipo": "Premio / Fundación nacional",
+        "pais": "México",
+        "estadoPipeline": "En evaluación de elegibilidad",
+        "ventana": "19 mar 2027",
+        "montoReferencia": "$175,000 MXN",
+        "requisitoClave": "Recibo deducible vigente (donataria autorizada SAT)",
+        "contactoPublicado": ""
+      },
+      {
+        "id": "FIN-29",
+        "nombre": "Monarch Depot / MJV",
+        "tipo": "Programa internacional (encaje débil)",
+        "pais": "EE. UU. / Red CPKC",
+        "estadoPipeline": "Descarte / Encaje débil documentado",
+        "ventana": "31 ene 2027",
+        "montoReferencia": "Hasta USD 3,000",
+        "requisitoClave": "Socio MJV o colaborador invitado · jardín monarca",
+        "contactoPublicado": ""
+      },
+      {
+        "id": "FIN (CFH)",
+        "nombre": "CFH Foundation",
+        "tipo": "Fundación internacional",
+        "pais": "Internacional",
+        "estadoPipeline": "Priorizada — Nota de concepto",
+        "ventana": "22 dic 2026 (nota) / 15 feb 2027 (invitación)",
+        "montoReferencia": "USD 23,000 (Esc. A) / USD 13,000 (Esc. B)",
+        "requisitoClave": "Elegir escenario, % esfuerzo líderes, crear cuenta",
+        "contactoPublicado": ""
+      },
+      {
+        "id": "FIN (PPD-GEF)",
+        "nombre": "PPD-GEF Fase 8",
+        "tipo": "Fondo multilateral",
+        "pais": "México / PNUD",
+        "estadoPipeline": "En verificación geográfica",
+        "ventana": "Corte 30 mar 2027",
+        "montoReferencia": "",
+        "requisitoClave": "Confirmar elegibilidad del Istmo (paisajes Mixteca Árida y Sierras)",
+        "contactoPublicado": ""
+      },
+      {
+        "id": "FIN (FAHHO)",
+        "nombre": "Home Runs FAHHO",
+        "tipo": "Fundación regional (Oaxaca)",
+        "pais": "México",
+        "estadoPipeline": "Condicionada a trámite SAT",
+        "ventana": "Por ciclo",
+        "montoReferencia": "",
+        "requisitoClave": "Donataria autorizada del SAT",
+        "contactoPublicado": "fahho.mx (referencia pública)"
+      },
+      {
+        "id": "FIN (Whitley)",
+        "nombre": "Whitley Fund for Nature",
+        "tipo": "Fundación internacional",
+        "pais": "Reino Unido",
+        "estadoPipeline": "Asignación de planeación (ciclo 2028)",
+        "ventana": "Ciclo 2028 (2027 cerró 30 oct 2026)",
+        "montoReferencia": "$1,285,825 MXN (en plan Año 1)",
+        "requisitoClave": "No es confirmación ni postulación vigente para 2027",
+        "contactoPublicado": ""
+      },
+      {
+        "id": "FIN (MIP-50%)",
+        "nombre": "Subvención Proyecto MIP (estilo USAID / FHI 360)",
+        "tipo": "Cooperación / Subvención",
+        "pais": "Internacional",
+        "estadoPipeline": "Otorgado al 50 % en plan (sin desembolso)",
+        "ventana": "18 meses (firmada prop. 17 nov 2026)",
+        "montoReferencia": "$1,348,420 MXN",
+        "requisitoClave": "2 CFR 200 · ajustar metas a alcance financiado y corregir RFC",
+        "contactoPublicado": ""
+      },
+      {
+        "id": "FIN (Rufford)",
+        "nombre": "The Rufford Foundation",
+        "tipo": "Fundación internacional",
+        "pais": "Reino Unido",
+        "estadoPipeline": "Prevista / Alerta doble conteo",
+        "ventana": "",
+        "montoReferencia": "$35,828 (Año 1) / $145,125 (MIP)",
+        "requisitoClave": "Hasta GBP 7,000 a personas · resolver doble conteo",
+        "contactoPublicado": ""
+      },
+      {
+        "id": "FIN (Global EbA)",
+        "nombre": "Global EbA Fund",
+        "tipo": "Fondo internacional",
+        "pais": "Internacional",
+        "estadoPipeline": "Prevista / Alerta elegibilidad y doble conteo",
+        "ventana": "",
+        "montoReferencia": "$80,460 (Año 1) / $250,000 (MIP)",
+        "requisitoClave": "Nota PDF: Global EbA no financia a México · resolver doble conteo",
+        "contactoPublicado": ""
+      }
+    ],
+    "pipelineOportunidades": [
+      {
+        "id": "OPP-01",
+        "oportunidad": "CFH Foundation — Nota de concepto",
+        "via": "Vía 1 · Grandes donantes",
+        "responsable": "Carlos López Montero / Steffi G. Morales Castro",
+        "etapa": "Priorizada (Nota de concepto)",
+        "montoEstimadoMxn": 402500,
+        "probabilidadHipotesisPct": null,
+        "siguientePaso": "Elegir Escenario A (USD 23,000) o B (USD 13,000) y crear cuenta antes del 22 dic 2026",
+        "fechaLimite": "22 dic 2026"
+      },
+      {
+        "id": "OPP-02",
+        "oportunidad": "PPD-GEF Fase 8",
+        "via": "Vía 1 · Grandes donantes",
+        "responsable": "Por definir",
+        "etapa": "En verificación geográfica",
+        "montoEstimadoMxn": null,
+        "probabilidadHipotesisPct": null,
+        "siguientePaso": "Enviar consulta de elegibilidad del Istmo oriente",
+        "fechaLimite": "30 mar 2027"
+      },
+      {
+        "id": "OPP-03",
+        "oportunidad": "Premio Amanda Rimoch (FIN-26)",
+        "via": "Vía 1 · Grandes donantes",
+        "responsable": "Steffi Guadalupe Morales Castro",
+        "etapa": "Condicionada a donataria SAT",
+        "montoEstimadoMxn": 175000,
+        "probabilidadHipotesisPct": null,
+        "siguientePaso": "Confirmar estatus de donataria autorizada SAT",
+        "fechaLimite": "19 mar 2027"
+      },
+      {
+        "id": "OPP-04",
+        "oportunidad": "Home Runs FAHHO",
+        "via": "Vía 1 · Grandes donantes",
+        "responsable": "Steffi Guadalupe Morales Castro",
+        "etapa": "Condicionada a donataria SAT",
+        "montoEstimadoMxn": null,
+        "probabilidadHipotesisPct": null,
+        "siguientePaso": "Completar trámite de donataria autorizada SAT",
+        "fechaLimite": "Por ciclo"
+      },
+      {
+        "id": "OPP-05",
+        "oportunidad": "Whitley Fund for Nature (Ciclo 2028)",
+        "via": "Vía 1 · Grandes donantes",
+        "responsable": "Carlos López Montero",
+        "etapa": "Asignación de planeación (2028)",
+        "montoEstimadoMxn": 1285825,
+        "probabilidadHipotesisPct": null,
+        "siguientePaso": "Preparar evidencia Año 1 para ciclo 2028 (convocatoria 2027 cerrada)",
+        "fechaLimite": "Ciclo 2028"
+      },
+      {
+        "id": "OPP-06",
+        "oportunidad": "Monarch Depot / MJV (FIN-29)",
+        "via": "Vía 1 · Grandes donantes",
+        "responsable": "",
+        "etapa": "Encaje débil (jardín monarca)",
+        "montoEstimadoMxn": 52500,
+        "probabilidadHipotesisPct": null,
+        "siguientePaso": "Evaluar si se descarta por falta de encaje territorial",
+        "fechaLimite": "31 ene 2027"
+      }
+    ],
+    "asignacionesResumen": [
+      { "fuente": "Whitley Fund for Nature", "anio": "Año 1", "montoPlanMxn": 1285825, "estadoEnHoja": "Confirmado en plan (asignación de planeación)", "observacion": "Convocatoria 2027 cerró 30 oct 2026; próximo ciclo 2028. $0 recibido." },
+      { "fuente": "Global EbA Fund", "anio": "Año 1", "montoPlanMxn": 80460, "estadoEnHoja": "Confirmado en plan", "observacion": "Alerta: Global EbA no financia a México; posible doble conteo con paquete MIP." },
+      { "fuente": "The Rufford Foundation", "anio": "Año 1", "montoPlanMxn": 35828, "estadoEnHoja": "Confirmado en plan", "observacion": "Alerta: posible doble conteo con paquete MIP." },
+      { "fuente": "Subvención Proyecto MIP (50 %)", "anio": "Años 2–3", "montoPlanMxn": 1348420, "estadoEnHoja": "Otorgado en plan (50 %)", "observacion": "Requiere ajustar metas de formato al alcance financiado." },
+      { "fuente": "Global EbA Fund (Paquete MIP)", "anio": "Años 2–3", "montoPlanMxn": 250000, "estadoEnHoja": "Incluido en paquete MIP", "observacion": "Parte de los $395,125 de doble conteo potencial." },
+      { "fuente": "The Rufford Foundation (Paquete MIP)", "anio": "Años 2–3", "montoPlanMxn": 145125, "estadoEnHoja": "Incluido en paquete MIP", "observacion": "Parte de los $395,125 de doble conteo potencial." },
+      { "fuente": "Brecha sin financiador (Año 1 + Año 3)", "anio": "Año 1 y Año 3", "montoPlanMxn": 394286, "estadoEnHoja": "Brecha ($221,575 Año 1 + $172,711 Año 3)", "observacion": "ACT-16 ($121,659) y ACT-18 ($51,052) en rojo en Año 3." }
+    ]
+  }
+}

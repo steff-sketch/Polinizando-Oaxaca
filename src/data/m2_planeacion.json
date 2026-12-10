@@ -1,0 +1,399 @@
+{
+  "fuenteMeta": "Polinizando Oaxaca A.C. — Informe de planeación estratégica, operativa y gobernanza (págs. 18–35 del PDF; corte al 3 de diciembre de 2026).",
+  "arbolSoluciones": {
+    "impactoLargoPlazo": "Sistemas agroalimentarios y ecosistemas territoriales más compatibles con la conservación de polinizadores y con los medios de vida locales.",
+    "objetivoCentral": "Fortalecer la toma de decisiones coordinadas y basadas en evidencia para integrar la protección de polinizadores en las cadenas agroalimentarias y en las decisiones territoriales.",
+    "transformaciones": [
+      {
+        "numero": 1,
+        "titulo": "Coordinación",
+        "detalle": "De la coordinación episódica a un mecanismo de diálogo con reglas: mesa multiactor con responsables, acuerdos voluntarios y seguimiento."
+      },
+      {
+        "numero": 2,
+        "titulo": "Información",
+        "detalle": "De reportes dispersos a un registro verificable de incidentes, con protocolo, criterios de calidad y privacidad."
+      },
+      {
+        "numero": 3,
+        "titulo": "Diagnóstico técnico",
+        "detalle": "De decisiones sin línea base a decisiones apoyadas en información: revisión de prácticas y riesgos con especialistas y pruebas voluntarias."
+      },
+      {
+        "numero": 4,
+        "titulo": "Aprendizaje",
+        "detalle": "De la capacitación genérica a la asistencia técnica definida por necesidades, con tablero de acuerdos e informes de aprendizaje."
+      }
+    ],
+    "productosVerificables": [
+      "Mapa de actores",
+      "Protocolo y registro de incidentes",
+      "Línea base diseñada",
+      "Talleres evaluados",
+      "Acuerdos con seguimiento",
+      "Informes de aprendizaje"
+    ],
+    "condicionCalidad": "Las causas locales y su vínculo con las prácticas productivas son hipótesis por validar con entrevistas, observación, revisión técnica y fuentes oficiales. Si un supuesto crítico no se cumple, el diseño se rehace.",
+    "pasosPriorizacion": [
+      { "paso": 1, "titulo": "Mapa de actores y reglas de coordinación" },
+      { "paso": 2, "titulo": "Protocolo de registro y diseño de línea base" },
+      { "paso": 3, "titulo": "Consulta de necesidades y capacitación con especialistas" },
+      { "paso": 4, "titulo": "Diagnóstico de viabilidad de prácticas y cadena de valor" },
+      { "paso": 5, "titulo": "Restauración o escalamiento, solo tras evaluación" }
+    ],
+    "matrizPriorizacion": [
+      {
+        "accion": "Mapa de actores y coordinación",
+        "prioridad": "Iniciar primero",
+        "controlOng": "Alto",
+        "condicionAvanzar": "Validar neutralidad, representación, reglas y responsables.",
+        "impactoScore": 90,
+        "esfuerzoScore": 30
+      },
+      {
+        "accion": "Protocolo y línea base",
+        "prioridad": "Fase preparatoria",
+        "controlOng": "Alto en diseño; compartido en campo",
+        "condicionAvanzar": "Privacidad, variables, costes y revisión técnica aprobados.",
+        "impactoScore": 95,
+        "esfuerzoScore": 45
+      },
+      {
+        "accion": "Formación técnica",
+        "prioridad": "Tras el diagnóstico",
+        "controlOng": "Compartido",
+        "condicionAvanzar": "Brechas demostradas y especialista competente.",
+        "impactoScore": 75,
+        "esfuerzoScore": 60
+      },
+      {
+        "accion": "Estudio de viabilidad comercial",
+        "prioridad": "Exploratorio",
+        "controlOng": "Bajo a medio",
+        "condicionAvanzar": "Demanda, costes, requisitos y participación verificados.",
+        "impactoScore": 60,
+        "esfuerzoScore": 70
+      },
+      {
+        "accion": "Restauración a escala",
+        "prioridad": "Diferir",
+        "controlOng": "Compartido / bajo",
+        "condicionAvanzar": "Diagnóstico ecológico, permisos, tenencia, mantenimiento y monitoreo.",
+        "impactoScore": 80,
+        "esfuerzoScore": 95
+      }
+    ],
+    "controlOngVsAliados": {
+      "controla": "El diseño del protocolo, la facilitación de la mesa, la documentación y el seguimiento de acuerdos.",
+      "dependeAliados": "El levantamiento de datos se comparte; los análisis técnicos dependen de universidades y especialistas. Por eso ninguna fase se promete sin aliado confirmado."
+    }
+  },
+  "identidad": {
+    "misionPropuesta": "Facilitar la coordinación territorial y la generación de evidencia para proteger a las abejas y otros polinizadores, promoviendo prácticas productivas compatibles con la biodiversidad y fortaleciendo la participación de comunidades apícolas y agrícolas en Oaxaca.",
+    "vision3AniosPropuesta": "Ser una organización confiable en Oaxaca por facilitar acuerdos transparentes entre actores del territorio y generar información útil para decisiones que favorezcan la convivencia entre actividades agroalimentarias y conservación de polinizadores. Estado verificable al cierre: protocolo operativo, registro con criterios de calidad, alianzas técnicas activas y un modelo evaluado para decidir si se amplía. No se promete una recuperación ecológica atribuible solo a la ONG.",
+    "valores": [
+      { "valor": "Imparcialidad", "regla": "Declaración de conflicto de interés en cada proceso." },
+      { "valor": "Evidencia", "regla": "Revisión técnica antes de atribuir una causa." },
+      { "valor": "Participación", "regla": "Consentimiento para entrevistas y registro." },
+      { "valor": "Equidad", "regla": "Representación cuidada de grupos subrepresentados." },
+      { "valor": "Transparencia", "regla": "Metodología y decisiones publicadas y registradas." },
+      { "valor": "Precaución ambiental", "regla": "No intervenir a escala sin diagnóstico ecológico." },
+      { "valor": "Protección de datos", "regla": "Reportes anonimizados; ubicaciones de apiarios protegidas." },
+      { "valor": "Rendición de cuentas", "regla": "Canal de quejas activo y respuesta documentada." }
+    ],
+    "propuestaValor": "Conectar actores, ordenar evidencia y dar seguimiento transparente a los acuerdos, para que la protección de polinizadores se integre mejor en las decisiones productivas y territoriales. Beneficiarios: apicultoras y apicultores, productores, comunidades y autoridades. Aliados: universidades, especialistas, organizaciones locales y dependencias.",
+    "estado": "Misión, visión y valores están en propuesta lista para revisión y aprobación institucional. El foco inicial sugerido es el oriente del Istmo; su confirmación depende de consulta, seguridad, aliados y logística."
+  },
+  "estrategiaExterna": {
+    "objetivos": [
+      { "numero": 1, "titulo": "Coordinar", "detalle": "Un mecanismo participativo de coordinación y seguimiento funcionando en el territorio piloto." },
+      { "numero": 2, "titulo": "Registrar", "detalle": "Un registro de incidentes con protocolo de verificación y de privacidad." },
+      { "numero": 3, "titulo": "Probar", "detalle": "Necesidades técnicas identificadas y pruebas voluntarias facilitadas con aliados." },
+      { "numero": 4, "titulo": "Decidir", "detalle": "Evidencia suficiente para decidir escalar, modificar o detener. Las metas cuantitativas se fijan tras el censo y la línea base." }
+    ],
+    "controlableVsExterno": {
+      "controlable": "Protocolo aprobado, mapa de actores, reuniones documentadas, registro funcional, análisis de necesidades e informes de aprendizaje.",
+      "externo": "El cambio de prácticas y la reducción de incidentes dependen de actores y contexto; no se prometen como resultado propio."
+    },
+    "fases": [
+      { "fase": "Fase 1", "detalle": "Coordinación, diagnóstico participativo y registro." },
+      { "fase": "Fase 2", "detalle": "Formación técnica según necesidades comprobadas." },
+      { "fase": "Fase 3", "detalle": "Expansión solo si la evaluación confirma utilidad, participación, coste asumible y socios." }
+    ],
+    "puertaDecisionCriterios": [
+      "Calidad y uso del registro",
+      "Participación equitativa",
+      "Acuerdos con seguimiento",
+      "Costes y recursos",
+      "Revisión de riesgos",
+      "Evidencia de demanda"
+    ],
+    "serviciosSi": "Registro y seguimiento de incidentes con orientación: qué datos recopilar, cómo proteger la identidad y cómo derivar a especialistas o autoridades. Complemento: facilitación neutral de mesas y formación basada en diagnóstico.",
+    "serviciosNo": "Dictámenes toxicológicos, asesoría fitosanitaria especializada, certificaciones ni intermediación comercial, mientras no haya personal acreditado y acuerdos formales."
+  },
+  "estrategiaInterna": {
+    "equipoMinimoFunciones": [
+      "Coordinación ejecutiva",
+      "Facilitación territorial",
+      "Monitoreo, evaluación, aprendizaje y datos (MEAL)",
+      "Administración y finanzas",
+      "Asesoría técnica externa en apicultura, ecología y fitosanidad",
+      "Punto focal independiente de quejas"
+    ],
+    "brechasEvaluar": [
+      "Entrevista cualitativa",
+      "Diseño de indicadores",
+      "Protección de datos",
+      "Facilitación de conflictos",
+      "Presupuesto",
+      "Salvaguardas",
+      "Gestión documental",
+      "Lectura de evidencia científica"
+    ],
+    "nueveProcesosPrioritarios": [
+      "Gestión de actores y consentimiento",
+      "Recepción y verificación de incidentes",
+      "Protección y acceso a datos",
+      "Reuniones y actas",
+      "Seguimiento de compromisos",
+      "Compras y pagos",
+      "Archivo documental",
+      "Atención de quejas",
+      "Reporte MEAL"
+    ],
+    "sistemasMinimos": [
+      "Repositorio con permisos",
+      "Registro con identificadores anonimizados",
+      "Hoja de acuerdos",
+      "Libro de ingresos y gastos",
+      "Matriz de riesgos",
+      "Registro de conflictos de interés",
+      "Tablero de indicadores"
+    ],
+    "cicloMeal": "El ciclo es trimestral: recopilar, validar, analizar, dialogar con actores, decidir ajustes y documentar la respuesta. La teoría del cambio se revisa cada año. Los datos se desagregan por sexo, localidad o pertenencia indígena solo con consentimiento, protección de identidad y utilidad clara."
+  },
+  "matrizEstrategica": {
+    "horizonteAnios": [
+      { "anio": "Año 1 · Validar", "foco": "Territorio, actores, causas y línea base", "detalle": "Protocolo, gobernanza y registro mínimo aprobados." },
+      { "anio": "Año 2 · Aplicar", "foco": "Ajustes y acuerdos voluntarios", "detalle": "Formación técnica por brechas y acuerdos voluntarios con seguimiento." },
+      { "anio": "Año 3 · Decidir", "foco": "Evaluación y decisión", "detalle": "Evaluar resultados y decidir continuidad o réplica condicionada." }
+    ],
+    "objetivos": [
+      {
+        "clave": "OE-01",
+        "objetivo": "Coordinación y gobernanza territorial",
+        "indicadorPrincipal": "% de compromisos de la mesa revisados en plazo",
+        "meta": "Por definir tras línea base. Año 1: mesa instalada y operando",
+        "responsable": "Por contratar — Responsable Territorial"
+      },
+      {
+        "clave": "OE-02",
+        "objetivo": "Generación de evidencia y monitoreo",
+        "indicadorPrincipal": "% de reportes que cumplen campos mínimos",
+        "meta": "Por definir tras línea base. Año 1: protocolo y registro operando",
+        "responsable": "Por contratar — MEAL y Datos"
+      },
+      {
+        "clave": "OE-03",
+        "objetivo": "Agroecología y manejo integrado de plagas (MIP)",
+        "indicadorPrincipal": "N.º de talleres según brechas",
+        "meta": "Por definir tras diagnóstico. Año 1: talleres en meses 7 a 9",
+        "responsable": "Por contratar — Responsable Territorial"
+      },
+      {
+        "clave": "OE-04",
+        "objetivo": "Evidencia para escalar, modificar o detener",
+        "indicadorPrincipal": "Coste por actividad y desviación presupuestaria",
+        "meta": "Evaluación anual y nota de decisión. Referencia: piloto $25,982 / 2 días",
+        "responsable": "Carlos López Montero — Dirección Ejecutiva"
+      },
+      {
+        "clave": "OE-05",
+        "objetivo": "Sostenibilidad institucional",
+        "indicadorPrincipal": "% de procesos prioritarios documentados y operando",
+        "meta": "Por definir. Año 1: procesos documentados",
+        "responsable": "Carlos López Montero — Dirección Ejecutiva"
+      },
+      {
+        "clave": "OE-06",
+        "objetivo": "Sistema MEAL y aprendizaje",
+        "indicadorPrincipal": "N.º de revisiones trimestrales MEAL",
+        "meta": "4 revisiones trimestrales y 1 revisión anual de la teoría del cambio",
+        "responsable": "Por contratar — MEAL y Datos"
+      }
+    ],
+    "primeros90a120Dias": "Censo de actores y apiarios voluntarios, protocolo de reporte, registro retrospectivo con nivel de confiabilidad explícito, variables de exposición, floración, clima y manejo definidas por especialistas, encuesta de necesidades y línea base de gobernanza."
+  },
+  "iniciativas": {
+    "lista": [
+      {
+        "codigo": "A",
+        "titulo": "Coordinación territorial",
+        "descripcion": "Mapa de actores, reglas de participación, facilitación neutral y tablero de acuerdos. Es la puerta de entrada de todo lo demás: sin mesa legítima no hay registro que se sostenga.",
+        "responsable": "Por contratar (Territorial) / Carlos López Montero",
+        "coste": "Por confirmar en validación del Año 1",
+        "puerta": "Secuencia 1 (junto con B)"
+      },
+      {
+        "codigo": "B",
+        "titulo": "Evidencia",
+        "descripcion": "Protocolo, registro anonimizado, revisión técnica y línea base. Convierte testimonios dispersos en información comparable, con nivel de confiabilidad declarado.",
+        "responsable": "Por contratar (MEAL y Datos)",
+        "coste": "Por confirmar en validación del Año 1",
+        "puerta": "Secuencia 1 (junto con A)"
+      },
+      {
+        "codigo": "C",
+        "titulo": "Capacidades",
+        "descripcion": "Diagnóstico de necesidades y talleres con especialistas. La formación responde a brechas demostradas, no a un temario genérico decidido desde el escritorio.",
+        "responsable": "Por contratar (Territorial) + Asesoría Técnica Externa (Por definir)",
+        "coste": "Por confirmar tras diagnóstico de Año 1",
+        "puerta": "Secuencia 2 (tras diagnóstico)"
+      },
+      {
+        "codigo": "D",
+        "titulo": "Aprendizaje y factibilidad",
+        "descripcion": "Evaluación de utilidad, costes, riesgos y posibilidad de continuidad. Su producto no es un informe bonito: es la decisión de seguir, ajustar o parar.",
+        "responsable": "Carlos López Montero + Steffi Guadalupe Morales Castro + MEAL (Por contratar)",
+        "coste": "Por confirmar en cierre de ciclo anual",
+        "puerta": "Secuencia 3 (cierre de ciclo anual)"
+      }
+    ],
+    "fichaObligatoriaCampos": [
+      "Objetivo asociado",
+      "Población",
+      "Productos",
+      "Calendario",
+      "Responsable",
+      "Presupuesto",
+      "Riesgos",
+      "Indicadores",
+      "Criterios para pausar o ampliar"
+    ],
+    "cicloVida": [
+      { "etapa": "Arranca", "regla": "Con ficha completa y responsable nombrado" },
+      { "etapa": "Se revisa", "regla": "Cada trimestre, con indicadores y riesgos" },
+      { "etapa": "Se pausa", "regla": "Si falla un criterio de la puerta de decisión" },
+      { "etapa": "Se amplía", "regla": "Solo con evaluación favorable documentada" }
+    ]
+  },
+  "poa": {
+    "anio1": {
+      "objetivo": "Preparar y validar el modelo mínimo de coordinación y evidencia. Al cierre debe existir territorio y población validados, mapa de actores actualizado, línea base levantada, protocolo de incidentes y privacidad aprobado, primer ciclo de diálogo realizado, tablero operativo y revisión de continuidad.",
+      "total": 1623688,
+      "operacion": 1449008,
+      "campoDirectoAprox": 174680,
+      "confirmadoPlan": 1402113,
+      "porcentaje": 86.4,
+      "brecha": 221575,
+      "notaCostosPiloto": "Costos de referencia del piloto: salida de campo de 2 días $23,620, evento de 1 día $11,800, especialista $3,000 por día; piloto completo $25,982 con 10 % de contingencia. Estimaciones: se piden 3 cotizaciones. Todas las actividades figuran como Pendiente en la hoja.",
+      "actividades": [
+        { "clave": "ACT-01", "actividad": "Revisión documental y mapa de actores (OE-01)", "periodo": "Ene–Feb 2026", "responsable": "Territorial (Por contratar)", "presupuesto": 0, "presupuestoTexto": "$0 · 1 mapa actualizado", "financiador": "Plan Año 1 (asignado)", "estado": "Pendiente", "semaforo": "ambar" },
+        { "clave": "ACT-02", "actividad": "Consentimiento informado e instrumentos (OE-02)", "periodo": "Feb–Abr", "responsable": "MEAL (Por contratar)", "presupuesto": 18000, "presupuestoTexto": "$18,000 · 1 protocolo", "financiador": "Plan Año 1 (asignado)", "estado": "Pendiente", "semaforo": "ambar" },
+        { "clave": "ACT-03", "actividad": "Contacto y selección transparente de participantes", "periodo": "Feb–Abr", "responsable": "Territorial (Por contratar)", "presupuesto": 0, "presupuestoTexto": "$0 · 5 municipios", "financiador": "Plan Año 1 (asignado)", "estado": "Pendiente", "semaforo": "ambar" },
+        { "clave": "ACT-04", "actividad": "Entrevistas exploratorias y consulta a actores (12 a 18 entrevistas)", "periodo": "Mar–May", "responsable": "Territorial (Por contratar)", "presupuesto": 47240, "presupuestoTexto": "$47,240 · 12 a 18 entrevistas*", "financiador": "Plan Año 1 (asignado)", "estado": "Pendiente", "semaforo": "ambar" },
+        { "clave": "ACT-05", "actividad": "Variables y levantamiento de línea base", "periodo": "Mar–May", "responsable": "MEAL (Por contratar)", "presupuesto": 23620, "presupuestoTexto": "$23,620 · 1 reporte", "financiador": "Plan Año 1 (asignado)", "estado": "Pendiente", "semaforo": "ambar" },
+        { "clave": "ACT-06", "actividad": "Mesa multiactor: instalación y primer ciclo", "periodo": "May–Jul", "responsable": "Territorial (Por contratar)", "presupuesto": 23600, "presupuestoTexto": "$23,600 · sesiones con acta", "financiador": "Plan Año 1 (asignado)", "estado": "Pendiente", "semaforo": "ambar" },
+        { "clave": "ACT-07", "actividad": "Prueba de usabilidad del registro de incidentes", "periodo": "Año 1", "responsable": "MEAL (Por contratar)", "presupuesto": null, "presupuestoTexto": "Registro mínimo probado", "financiador": "Plan Año 1 (asignado)", "estado": "Pendiente", "semaforo": "ambar" },
+        { "clave": "ACT-08", "actividad": "Formación técnica según necesidades (OE-03)", "periodo": "Jul–Sep", "responsable": "Territorial (Por contratar)", "presupuesto": 23600, "presupuestoTexto": "$23,600", "financiador": "Plan Año 1 (asignado)", "estado": "Pendiente", "semaforo": "ambar" },
+        { "clave": "ACT-09 a 11", "actividad": "Capacitación interna ($15,000) · informe y plan Año 2 · seguimiento MEAL y tablero", "periodo": "Ene–Dic", "responsable": "Equipo", "presupuesto": 38620, "presupuestoTexto": "Cap. interna $15,000 · Ver hoja POA1", "financiador": "Plan Año 1 (parcial en brecha $221,575)", "estado": "Pendiente", "semaforo": "ambar" },
+        { "clave": "ADM-01", "actividad": "Operación administrativa institucional", "periodo": "Ene–Dic", "responsable": "Admón. y Finanzas (Steffi G. Morales Castro)", "presupuesto": 1449008, "presupuestoTexto": "$1,449,008", "financiador": "Rufford $35,828 + Global EbA $80,460 + Whitley $1,285,825 (planeación) + Brecha $221,575", "estado": "Pendiente (Whitley ciclo 2028)", "semaforo": "ambar" }
+      ]
+    },
+    "anio2": {
+      "notaCondicional": "El Año 2 es condicional: se activa solo tras la revisión del Año 1. Financiado al 100 % en el plan con la subvención otorgada al 50 % y los financiadores Rufford y Global EbA, según la hoja POA2.",
+      "total": 1344391,
+      "confirmadoPlan": 1344391,
+      "porcentaje": 100.0,
+      "brecha": 0,
+      "revisionSemestral": "Revisión semestral obligatoria: plan contra ejecución, desviaciones con causa y respuesta, consulta a participantes sobre utilidad y seguridad, matriz de riesgos actualizada y ajustes de presupuesto y calendario.",
+      "actividades": [
+        { "clave": "ACT-12", "actividad": "Operación continua del registro de incidentes, con temporada crítica dic–mar (OE-02)", "periodo": "Ene–Dic 2027", "indicador": "% de incidentes con verificación documentada", "presupuesto": 208821.56, "financiador": "Paquete MIP otorgado 50 % + Rufford + Global EbA", "estado": "Confirmado en plan", "semaforo": "verde" },
+        { "clave": "ACT-13", "actividad": "Mesas de coordinación y acuerdos voluntarios (OE-01)", "periodo": "Feb–Nov 2027", "indicador": "% de compromisos revisados en plazo", "presupuesto": 128112, "financiador": "Paquete MIP otorgado 50 %", "estado": "Confirmado en plan", "semaforo": "verde" },
+        { "clave": "ACT-14", "actividad": "Formación técnica y pruebas voluntarias con aliados (OE-03)", "periodo": "Mar–Oct 2027", "indicador": "Meta por definir tras la revisión del Año 1", "presupuesto": 225337, "financiador": "Paquete MIP otorgado 50 %", "estado": "Confirmado en plan", "semaforo": "verde" },
+        { "clave": "ACT-15", "actividad": "Revisión semestral y gestión adaptativa (OE-04)", "periodo": "2027", "indicador": "Revisión documentada", "presupuesto": 24000, "financiador": "Paquete MIP otorgado 50 %", "estado": "Confirmado en plan", "semaforo": "verde" },
+        { "clave": "ACT-19", "actividad": "Refuerzo de participación de grupos subrepresentados (OE-01)", "periodo": "Feb–Nov 2027", "indicador": "Participación por segmento", "presupuesto": 0, "financiador": "Sin financiador asegurado", "estado": "Sin financiador asegurado", "semaforo": "rojo" },
+        { "clave": "ADM-02", "actividad": "Operación administrativa institucional", "periodo": "Ene–Dic 2027", "indicador": "—", "presupuesto": 758120.30, "financiador": "Paquete MIP otorgado 50 % + Rufford + Global EbA", "estado": "Confirmado en plan", "semaforo": "verde" }
+      ]
+    },
+    "anio3": {
+      "notaEvaluacion": "Prioriza la evaluación de procesos y resultados plausiblemente vinculados, la documentación del modelo y la decisión de continuidad. La réplica en Costa o Mixteca no se presume.",
+      "total": 571865,
+      "confirmadoPlan": 399154,
+      "brecha": 172711,
+      "productosAnio": "Evaluación final, análisis de costes, lecciones aprendidas, protocolos actualizados, plan de continuidad y nota de decisión sobre réplica.",
+      "actividades": [
+        { "clave": "ACT-16", "actividad": "Consolidación del registro y actualización de protocolos (OE-02)", "periodo": "Ene–Jun 2028", "responsable": "MEAL (Por contratar)", "presupuesto": 121659, "financiador": "Sin financiador", "estado": "Sin financiador asegurado", "semaforo": "rojo" },
+        { "clave": "ACT-17", "actividad": "Evaluación externa y documentación del modelo (OE-04)", "periodo": "Ene–Sep 2028", "responsable": "Dirección Ejecutiva (Carlos López Montero)", "presupuesto": 20094, "financiador": "Confirmado en plan", "estado": "Confirmado en plan (1 evaluación y 1 documento)", "semaforo": "verde" },
+        { "clave": "ACT-18", "actividad": "Decisión de continuidad o réplica condicionada (OE-04)", "periodo": "2028", "responsable": "Dirección Ejecutiva (Carlos López Montero)", "presupuesto": 51052, "financiador": "Sin financiador", "estado": "Sin financiador asegurado", "semaforo": "rojo" },
+        { "clave": "ADM-03", "actividad": "Operación administrativa institucional", "periodo": "2028", "responsable": "Admón. y Finanzas (Steffi G. Morales Castro)", "presupuesto": 379060.14, "financiador": "Confirmado en plan", "estado": "Confirmado en plan", "semaforo": "verde" }
+      ]
+    },
+    "seguimiento": {
+      "frecuencias": [
+        { "ritmo": "Mensual", "foco": "Actividades y presupuesto: previsto contra realizado." },
+        { "ritmo": "Trimestral", "foco": "Indicadores, riesgos y quejas, con diálogo con actores." },
+        { "ritmo": "Semestral", "foco": "Evaluación con actores y devolución en territorio." },
+        { "ritmo": "Anual", "foco": "Revisión de la teoría del cambio y decisión de continuidad." }
+      ],
+      "semaforosRegla": [
+        { "color": "Verde", "significado": "Evidencia completa y plazo conforme." },
+        { "color": "Amarillo", "significado": "Retraso o dato incompleto: requiere acción y fecha." },
+        { "color": "Rojo", "significado": "Riesgo de daño, incumplimiento crítico o falta de recursos." }
+      ],
+      "notaKpiRojo": "En la hoja 17 (MEAL), los semáforos de los KPI-E01 a E08 permanecen en rojo o sin valor hasta que existan metas numéricas y línea base: es la señal correcta de un sistema que aún no ha medido, no un fracaso."
+    }
+  },
+  "gobernanza": {
+    "planos": [
+      { "area": "Asamblea de asociados", "rol": "Instancia máxima de la figura jurídica (cuando proceda según estatutos).", "responsable": "Según estatutos", "estado": "Por formalizar" },
+      { "area": "Consejo / Patronato", "rol": "Gobierno y supervisión: aprueba estrategia, presupuesto y apetito de riesgo.", "responsable": "Por definir", "estado": "Por definir" },
+      { "area": "Dirección Ejecutiva", "rol": "Ejecución, coordinación, relaciones institucionales y autorización dentro de límites.", "responsable": "Carlos López Montero", "estado": "Asignado" },
+      { "area": "Facilitación Territorial", "rol": "Convoca, facilita la mesa y levanta actas.", "responsable": "Por contratar", "estado": "Por contratar" },
+      { "area": "MEAL y Datos", "rol": "Calidad de datos, indicadores y aprendizaje.", "responsable": "Por contratar", "estado": "Por contratar" },
+      { "area": "Administración y Finanzas", "rol": "Registro, pagos y conciliación.", "responsable": "Steffi Guadalupe Morales Castro", "estado": "Asignado" },
+      { "area": "Asesoría Técnica Externa", "rol": "Criterios técnicos en apicultura, ecología y fitosanidad.", "responsable": "Por definir", "estado": "Por definir" },
+      { "area": "Enlace de Quejas", "rol": "Recibe y canaliza quejas con independencia de la operación.", "responsable": "Por definir", "estado": "Por definir" },
+      { "area": "Comunicación", "rol": "Difusión prudente, sin atribuciones sin prueba.", "responsable": "Por definir", "estado": "Por definir" }
+    ],
+    "notaEstatutos": "La estructura es una propuesta mínima. La figura jurídica y los órganos definitivos deben ajustarse a los estatutos y a asesoría legal mexicana; no debe presentarse como formalmente constituida hasta aprobar actas y estatutos. Las ocho áreas coinciden con la hoja 01 de configuración del Sistema de Procuración.",
+    "raci": [
+      { "decision": "Estrategia, presupuesto y riesgos", "aprueba": "Consejo / Patronato", "ejecuta": "Dirección Ejecutiva", "consultaInforma": "Especialista (C), equipo (I)" },
+      { "decision": "Operación diaria", "aprueba": "Dirección Ejecutiva", "ejecuta": "Dirección Ejecutiva", "consultaInforma": "Territorial y MEAL (I)" },
+      { "decision": "Registros y conciliación financiera", "aprueba": "Dirección Ejecutiva", "ejecuta": "Admón. y Finanzas", "consultaInforma": "Consejo (I)" },
+      { "decision": "Calidad de datos e indicadores", "aprueba": "Dirección Ejecutiva", "ejecuta": "MEAL y Datos", "consultaInforma": "Especialista (C)" },
+      { "decision": "Convocatoria y actas de la mesa", "aprueba": "Dirección Ejecutiva", "ejecuta": "Facilitación Territorial", "consultaInforma": "Participantes (I)" },
+      { "decision": "Quejas", "aprueba": "Instancia independiente", "ejecuta": "Enlace de Quejas", "consultaInforma": "Consejo sin personas involucradas" }
+    ],
+    "reglaPagos": "Quien solicita un pago no debe ser la única persona que lo aprueba y lo concilia. Cada decisión tiene un solo A (Aprueba) y al menos un R (Ejecuta).",
+    "tomaDecisionesPorTipo": [
+      { "tipo": "Estratégicas", "instancia": "Consejo / Patronato" },
+      { "tipo": "Operativas ordinarias", "instancia": "Dirección Ejecutiva" },
+      { "tipo": "Técnicas", "instancia": "Especialista externo, con revisión de Dirección" },
+      { "tipo": "Financieras fuera de presupuesto", "instancia": "Consejo o autoridad delegada" },
+      { "tipo": "Incidentes graves y protección de datos", "instancia": "Dirección con el responsable designado y asesoría" },
+      { "tipo": "Quejas contra la Dirección", "instancia": "Órgano independiente o Consejo sin la persona involucrada" }
+    ],
+    "conflictosInteres": "Se declaran relaciones personales, económicas o institucionales, reales, potenciales o aparentes. Declaración anual y por evento; la persona afectada no participa. En compras: criterios escritos y al menos 3 cotizaciones comparables.",
+    "rendicionCuentas": "Información mínima ante comunidades, apicultores, productores, aliados y donantes: objetivos, actividades, criterios de selección, recursos recibidos y usados, resultados, limitaciones, quejas agregadas y decisiones de ajuste.",
+    "quejasRetroalimentacion": "Al menos dos vías confidenciales (se aceptan quejas anónimas). Solo se publican estadísticas agregadas; nunca se publican datos personales ni ubicaciones sensibles de apiarios.",
+    "riesgosGobernanza": [
+      { "riesgo": "Polarización y captura de la mesa", "senalTemprana": "Un sector domina la agenda", "controlRespuesta": "Representación equilibrada, facilitación neutral, reglas y actas", "responsable": "Dirección y Territorial" },
+      { "riesgo": "Atribución causal sin prueba", "senalTemprana": "Se comunica una causalidad sin revisión", "controlRespuesta": "Protocolo de verificación, lenguaje prudente y revisión técnica", "responsable": "MEAL y especialista" },
+      { "riesgo": "Filtración de datos", "senalTemprana": "Ubicación o identidad compartida fuera del registro", "controlRespuesta": "Anonimización, accesos por roles, respaldo y retención limitada", "responsable": "Responsable de datos" },
+      { "riesgo": "Falta de financiación", "senalTemprana": "Sin fondos para la siguiente fase", "controlRespuesta": "Ejecución por etapas y criterio de pausa aprobado", "responsable": "Consejo y Finanzas" },
+      { "riesgo": "Conflicto de interés", "senalTemprana": "Proveedor relacionado con quien decide", "controlRespuesta": "Declaración, recusación y registro", "responsable": "Consejo y Administración" },
+      { "riesgo": "Riesgo físico y climático", "senalTemprana": "Condiciones inseguras o acceso interrumpido", "controlRespuesta": "Evaluación previa, canales alternativos y suspensión segura", "responsable": "Dirección y Territorial" }
+    ],
+    "sucesion": "Puestos críticos: Dirección Ejecutiva, finanzas, MEAL y datos, enlace territorial y administración del registro. Para cada uno: suplente temporal, capacitación cruzada y contraseñas en gestor autorizado (nunca compartidas como personales).",
+    "continuidadOperativa": "Plan mínimo ante evento climático, pérdida de acceso, caída del sistema, conflicto territorial, salida de persona clave o interrupción de financiación. Simulacro anual cuando la estructura y los recursos estén aprobados.",
+    "controlesFinancieros": [
+      { "control": "Presupuesto", "regla": "Aprobación previa y límites de delegación", "evidencia": "Presupuesto aprobado y acta" },
+      { "control": "Compra", "regla": "Justificación, comparación y declaración de conflicto", "evidencia": "Solicitud y cotizaciones (3)" },
+      { "control": "Pago", "regla": "Autorización separada de la solicitud", "evidencia": "Comprobante y aprobación" },
+      { "control": "Registro", "regla": "Libro de ingresos y gastos por proyecto", "evidencia": "Libro actualizado" },
+      { "control": "Conciliación", "regla": "Revisión por persona distinta de quien registra", "evidencia": "Conciliación y observaciones" },
+      { "control": "Datos", "regla": "Acceso por roles, respaldo y retención limitada", "evidencia": "Lista de accesos y registro de incidentes" }
+    ]
+  }
+}

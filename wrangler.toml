@@ -1,0 +1,7 @@
+# Configuración de Cloudflare Pages para Polinizando Oaxaca A.C.
+name = "polinizando-oaxaca-dashboard"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "dist"
+
+[env.production]
+name = "polinizando-oaxaca-dashboard"

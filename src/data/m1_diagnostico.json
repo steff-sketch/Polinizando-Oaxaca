@@ -1,0 +1,755 @@
+{
+  "fuenteMeta": "Polinizando Oaxaca A.C. — Revista Diagnóstica, Istmo de Tehuantepec 2026 (págs. 1–17 del PDF).",
+  "problemaPagina": {
+    "cicloCuatroPasos": [
+      {
+        "paso": 1,
+        "titulo": "Se fumiga",
+        "detalle": "El programa de mango aplica malatión sobre 40,000 ha en 2026.",
+        "fuenteIds": [5]
+      },
+      {
+        "paso": 2,
+        "titulo": "Coincide",
+        "detalle": "La aplicación cae en la floración apícola: diciembre a marzo.",
+        "fuenteIds": [5, 21]
+      },
+      {
+        "paso": 3,
+        "titulo": "Se exponen",
+        "detalle": "Las abejas visitan esa misma floración, sin aviso que permita protegerlas.",
+        "fuenteIds": [5, 6]
+      },
+      {
+        "paso": 4,
+        "titulo": "Se pierde",
+        "detalle": "Colmenas, ingreso apícola, polinización y confianza entre sectores.",
+        "fuenteIds": [11, 21]
+      }
+    ],
+    "testimonio50": {
+      "texto": "«Hasta 50 % de mortandad» — testimonio recogido en 2017.",
+      "anio": 2017,
+      "categoria": "C",
+      "fuenteId": 11,
+      "advertencia": "Categoría C: consistente en prensa 2017–2026, sin medición oficial. Este informe no lo presenta como dato medido ni lo usa como meta."
+    },
+    "sinAviso": "Sin un tercero independiente que documente el impacto con evidencia verificable, el conflicto se queda en testimonio contra testimonio. Esa es la causa raíz al nivel 5 de los Cinco Porqués.",
+    "conflictoCalendarios": "Es un conflicto de calendarios y de roles: Sefader ejecuta la fumigación y, a la vez, sería el mediador natural. Mango y apicultura necesitan la misma flor, en las mismas semanas.",
+    "arbolProblema": {
+      "causas": [
+        "Calendario fitosanitario sin coordinación apícola",
+        "Sin protocolo permanente de aviso (72 h)",
+        "Sin monitoreo georreferenciado independiente"
+      ],
+      "problemaCentral": "Coordinación insuficiente entre el calendario del mango y la floración apícola en 5 municipios del oriente del Istmo",
+      "efectos": [
+        "Exposición aguda de colonias en floración dic–mar",
+        "Pérdida de ingreso apícola y riesgo sobre polinización",
+        "Desconfianza territorial entre sectores",
+        "Decisiones públicas y privadas sin datos medidos"
+      ]
+    },
+    "lineaTiempo": [
+      {
+        "hito": "2017",
+        "titulo": "Declive apícola y testimonio",
+        "detalle": "La prensa registra el declive apícola del Istmo y el testimonio de «hasta 50 %» de mortandad por pesticidas y cambio climático.",
+        "fuenteIds": [11],
+        "grado": "C"
+      },
+      {
+        "hito": "2023–2024",
+        "titulo": "Peso exportador documentado",
+        "detalle": "EMEX documenta el peso exportador del corredor: San Pedro Tapanatepec concentra el 61 % (59,980.2 t).",
+        "fuenteIds": [13],
+        "grado": "B"
+      },
+      {
+        "hito": "Marzo 2026",
+        "titulo": "Cancelación SENASICA y daños",
+        "detalle": "SENASICA cancela exportación de 250 t de mango de 26 huertos con larvas; la prensa documenta muerte de abejas por malatión en 40,000 ha.",
+        "fuenteIds": [4, 5, 6],
+        "grado": "A/B"
+      },
+      {
+        "hito": "Hoy (2026)",
+        "titulo": "Mesa puntual sin mecanismo",
+        "detalle": "Existe antecedente de mesa de conciliación en Tapanatepec convocada por Sefader, pero no hay mecanismo permanente ni registro georreferenciado.",
+        "fuenteIds": [14, 21],
+        "grado": "B"
+      }
+    ]
+  },
+  "poblacion": {
+    "apicultoresMin": 150,
+    "apicultoresMax": 227,
+    "colmenasPorApicultorRef2017": 39,
+    "colmenasEstMin": 5850,
+    "colmenasEstMax": 8853,
+    "gradoUniverso": "B",
+    "fuenteUniversoId": 21,
+    "estratosOficiales": [
+      { "estrato": "Pequeño", "criterio": "Hasta 35 colmenas" },
+      { "estrato": "Mediano", "criterio": "36 a 100 colmenas" },
+      { "estrato": "Grande", "criterio": "101 colmenas o más" }
+    ],
+    "vacioDesglose": "El desglose por estrato, género y pertenencia indígena es un vacío de información: lo levantará el censo propio del proyecto.",
+    "puebloHuaveNota": {
+      "texto": "En San Francisco del Mar, pueblo huave, se registraron 926 hablantes de lengua indígena de 6,874 habitantes (2005). Referencia estatal Censo Agropecuario 2022: 113,241 colmenas en todo Oaxaca.",
+      "hablantes": 926,
+      "totalHabitantes": 6874,
+      "anio": 2005,
+      "fuenteId": 22
+    },
+    "propuestaValidar": {
+      "productoresDirectos": 140,
+      "participacionFemeninaMinPct": 35,
+      "familiaresIndirectosAprox": 560,
+      "escuelasCampoProductores": 45,
+      "monitoresEquipados": 17,
+      "fechaPropuesta": "20 de noviembre de 2026",
+      "nota": "Propuesta de metas ajustadas a validar — NO es población medida."
+    },
+    "directos": [
+      "Apicultores con apiarios en zona de mango",
+      "Fruticultores que dependen de la polinización",
+      "17 monitores locales capacitados y equipados (meta ajustada)"
+    ],
+    "indirectos": [
+      "Familias de los productores (~560 familiares en propuesta ajustada)",
+      "Comunidades de los 5 municipios",
+      "Compradores y cadenas locales de miel y mango"
+    ]
+  },
+  "geografia": {
+    "municipios": [
+      {
+        "nombre": "San Pedro Tapanatepec",
+        "participacionPct": 61,
+        "toneladas": 59980.2,
+        "caracteristica": "91 % grandes productores; sede de Grupo Palenque",
+        "ordenCorredor": 4,
+        "fuenteIds": [12, 13]
+      },
+      {
+        "nombre": "Santo Domingo Zanatepec",
+        "participacionPct": 19,
+        "toneladas": 18852.4,
+        "caracteristica": "44 % pequeños productores",
+        "ordenCorredor": 3,
+        "fuenteIds": [12, 13]
+      },
+      {
+        "nombre": "San Francisco Ixhuatán",
+        "participacionPct": 14,
+        "toneladas": 13968.6,
+        "caracteristica": "Corredor intermedio",
+        "ordenCorredor": 2,
+        "fuenteIds": [12, 13]
+      },
+      {
+        "nombre": "Chahuites",
+        "participacionPct": 3,
+        "toneladas": 2750.2,
+        "caracteristica": "Concentra las empacadoras (3 mil trabajadores con IMSS en nota 2023)",
+        "ordenCorredor": 5,
+        "fuenteIds": [3, 12, 13]
+      },
+      {
+        "nombre": "San Francisco del Mar",
+        "participacionPct": null,
+        "toneladas": null,
+        "caracteristica": "Corredor manguero · Pueblo huave; pesca, maíz, sorgo, ajonjolí y mango",
+        "ordenCorredor": 1,
+        "fuenteIds": [21, 22]
+      }
+    ],
+    "coincidenciaTotal": {
+      "espacial": "Apiarios y huertas comparten paisaje en los 5 municipios.",
+      "temporal": "Floración apícola dic–mar = ventana de fumigación con malatión.",
+      "gestion": "La unidad útil es el corredor, no el municipio aislado."
+    },
+    "cifraEnDisputa": {
+      "siap2022Ha": 19211.65,
+      "fuentesPeriodisticasMinHa": 23000,
+      "fuentesPeriodisticasMaxHa": 40000,
+      "nota": "Superficie de mango: SIAP 2022 reporta 19,211.65 ha estatales; fuentes periodísticas y gubernamentales citan 23,000 a 40,000 ha. Discrepancia pendiente de validación con Sefader y SIAP: no se usa como dato cerrado."
+    },
+    "notaMapaSinCoordenadas": "Sin coordenadas verificadas por apiario, este tablero no inventa puntos exactos: esquema relativo del corredor. El mapa de precisión llega con el monitoreo georreferenciado (OE-02)."
+  },
+  "tdaAsimetrico": {
+    "intro": "El TDA del GEF, creado para cuerpos de agua compartidos, se adaptó a un sistema agroalimentario con flujos comerciales internacionales. Cada eslabón incluye su grado de evidencia.",
+    "eslabones": [
+      {
+        "id": "TDA-01",
+        "eslabon": "Mercados internacionales del mango",
+        "detalle": "Demanda de exportación (EE. UU. y otros destinos).",
+        "grado": "B",
+        "fuenteIds": [12, 13]
+      },
+      {
+        "id": "TDA-02",
+        "eslabon": "Incentivos productivos",
+        "detalle": "Producir para exportar exige huertos sin plagas cuarentenarias.",
+        "grado": "B",
+        "fuenteIds": [4, 12]
+      },
+      {
+        "id": "TDA-03",
+        "eslabon": "Política fitosanitaria",
+        "detalle": "Campaña contra la mosca de la fruta con seguimiento de SENASICA.",
+        "grado": "A/B",
+        "fuenteIds": [4]
+      },
+      {
+        "id": "TDA-04",
+        "eslabon": "Producción concentrada",
+        "detalle": "San Pedro Tapanatepec concentra 61 % de la exportación regional.",
+        "grado": "B",
+        "fuenteIds": [13]
+      },
+      {
+        "id": "TDA-05",
+        "eslabon": "Aplicación de malatión",
+        "detalle": "40,000 ha reportadas en programa 2026 durante floración.",
+        "grado": "A/B",
+        "fuenteIds": [5, 6]
+      },
+      {
+        "id": "TDA-06",
+        "eslabon": "Externalidad sobre polinizadores",
+        "detalle": "Reportada en prensa desde 2017, todavía no medida oficialmente.",
+        "grado": "B/C",
+        "fuenteIds": [5, 6, 11]
+      },
+      {
+        "id": "TDA-07",
+        "eslabon": "Apicultura local",
+        "detalle": "150 a 227 apicultores verificados en el corredor.",
+        "grado": "B",
+        "fuenteIds": [21]
+      },
+      {
+        "id": "TDA-08",
+        "eslabon": "Comercialización local de la miel",
+        "detalle": "Venta cercana, sin trazabilidad exportadora comprobada en la subregión.",
+        "grado": "D",
+        "fuenteIds": [1, 21]
+      },
+      {
+        "id": "TDA-09",
+        "eslabon": "Mercados internacionales de la miel",
+        "detalle": "HIPOTÉTICO para esta subregión: no prometer exportación subregional.",
+        "grado": "E",
+        "fuenteIds": [1, 21]
+      }
+    ],
+    "solido": "Mango a exportación: al menos un caso confirmado (Grupo Palenque a EE. UU.). El punto de intervención defendible es el eslabón agroquímico-polinizador.",
+    "hipotetico": "Oaxaca exporta miel (71 % a Alemania / UE, desde Costa y Mixteca), pero la miel de estos 5 municipios no tiene exportación confirmada. Límites no identificados: destino exacto del mango fresco, origen del malatión y financiamiento internacional del programa 2026.",
+    "escalaEvidencia": [
+      { "grados": "A · B", "descripcion": "Documento oficial o prensa consistente y verificable", "color": "verde" },
+      { "grados": "C · D", "descripcion": "Testimonio o inferencia razonable, aún sin medición", "color": "ambar" },
+      { "grados": "E · F", "descripcion": "Hipótesis por comprobar o afirmación descartada", "color": "rojo" }
+    ]
+  },
+  "actores": {
+    "lista": [
+      {
+        "actor": "Sefader",
+        "tipo": "Gobierno de Oaxaca",
+        "queHace": "Ejecuta el programa fitosanitario con malatión (40,000 ha, 2026); convocó al menos una mesa de conciliación en Tapanatepec.",
+        "aQuienAtiende": "Fruticultores, vía el programa",
+        "dondeTrabaja": "5 municipios prioritarios",
+        "capacidad": "Alta",
+        "relacion": "Aliado necesario y, a la vez, objeto del monitoreo independiente: conflicto de roles.",
+        "cubreMonitoreo": false,
+        "cubreMediacion": false,
+        "fuenteIds": [5, 14]
+      },
+      {
+        "actor": "SENASICA",
+        "tipo": "Federal",
+        "queHace": "Campaña contra la mosca de la fruta; cancela exportaciones con larvas (250 t y 26 huertos del Istmo, marzo 2026).",
+        "aQuienAtiende": "Fruticultores exportadores",
+        "dondeTrabaja": "Nacional, con actividad en Oaxaca",
+        "capacidad": "Alta técnica",
+        "relacion": "Interlocutor técnico para la propuesta MIP.",
+        "cubreMonitoreo": false,
+        "cubreMediacion": false,
+        "fuenteIds": [4]
+      },
+      {
+        "actor": "Sistema Producto Apícola / UNA",
+        "tipo": "Gremial",
+        "queHace": "Representación gremial y vocería pública del conflicto desde 2017.",
+        "aQuienAtiende": "Apicultores afiliados",
+        "dondeTrabaja": "Estatal, con vocería activa en el Istmo",
+        "capacidad": "Media",
+        "relacion": "Aliado natural: la ONG respalda con evidencia, no duplica la vocería.",
+        "cubreMonitoreo": false,
+        "cubreMediacion": false,
+        "fuenteIds": [11, 21]
+      },
+      {
+        "actor": "Mangueros Unidos A.C.",
+        "tipo": "Organización de productores",
+        "queHace": "Apoyo técnico en manejo de plagas, capacitación, certificación de huertos y acceso a crédito.",
+        "aQuienAtiende": "Fruticultores organizados",
+        "dondeTrabaja": "Chahuites y San Pedro Tapanatepec",
+        "capacidad": "Media",
+        "relacion": "Interlocutor clave del componente MIP (C4).",
+        "cubreMonitoreo": false,
+        "cubreMediacion": false,
+        "fuenteIds": [21]
+      },
+      {
+        "actor": "Grupo Palenque",
+        "tipo": "Privado",
+        "queHace": "Planta procesadora de mango más grande de la zona oriente; huertos orgánicos y deshidratadora que exporta a EE. UU.",
+        "aQuienAtiende": "Mercado de exportación de mango deshidratado",
+        "dondeTrabaja": "Tapanatepec",
+        "capacidad": "Media-alta",
+        "relacion": "Socio potencial del piloto agroecológico.",
+        "cubreMonitoreo": false,
+        "cubreMediacion": false,
+        "fuenteIds": [12, 13, 21]
+      },
+      {
+        "actor": "FAHHO (Proyecto Abejas)",
+        "tipo": "Fundación",
+        "queHace": "Proyecto «Abejas» desde septiembre 2024: meliponas nativas, rescate de enjambres y educación.",
+        "aQuienAtiende": "Comunidades de meliponicultura",
+        "dondeTrabaja": "Oaxaca, sin evidencia de presencia en el Istmo oriente",
+        "capacidad": "Media",
+        "relacion": "No compite: meliponas nativas, no Apis mellifera comercial.",
+        "cubreMonitoreo": false,
+        "cubreMediacion": false,
+        "fuenteIds": [8]
+      },
+      {
+        "actor": "Acopiadores / exportadores (Mieles del Mayab, Mielmex y otros)",
+        "tipo": "Comercial",
+        "queHace": "Acopio y exportación de miel con estándares de trazabilidad.",
+        "aQuienAtiende": "Apicultores certificados",
+        "dondeTrabaja": "Costa y Mixteca; sin operación evidenciada en el Istmo oriente",
+        "capacidad": "Alta en sus regiones",
+        "relacion": "Interlocutores de largo plazo, condicionados a certificación (Fase 3).",
+        "cubreMonitoreo": false,
+        "cubreMediacion": false,
+        "fuenteIds": [1]
+      },
+      {
+        "actor": "Polinizando Oaxaca A.C.",
+        "tipo": "ONG facilitadora (la fila que faltaba)",
+        "queHace": "Facilitación de la coordinación territorial y generación de evidencia: mesa multiactor, registro de incidentes y MIP.",
+        "aQuienAtiende": "Apicultores y fruticultores de los 5 municipios",
+        "dondeTrabaja": "Oriente del Istmo (5 municipios piloto)",
+        "capacidad": "Facilitación",
+        "relacion": "Dirección Ejecutiva: Carlos López Montero · Administración y Finanzas: Steffi Guadalupe Morales Castro.",
+        "cubreMonitoreo": true,
+        "cubreMediacion": true,
+        "fuenteIds": [21]
+      }
+    ],
+    "lecturaMapa": "La lectura clave no es quién manda más, sino quién falta: en los actores preexistentes, ninguna fila cubre el monitoreo georreferenciado de mortandad ni la mediación permanente. Ese hueco es el proyecto.",
+    "filaFaltante": {
+      "actor": "Polinizando Oaxaca A.C.",
+      "queHace": "Facilitación de la coordinación territorial y generación de evidencia.",
+      "aQuienAtiende": "Apicultores y fruticultores de los 5 municipios.",
+      "como": "Mesa multiactor, registro de incidentes y MIP."
+    }
+  },
+  "metodoVacios": {
+    "metodos": [
+      { "tema": "Problema", "marco": "Árbol de problemas + Cinco Porqués (GEF)", "fuenteIds": [19] },
+      { "tema": "Población", "marco": "Targeting y priorización (PMA)", "fuenteIds": [18] },
+      { "tema": "Territorio y TDA", "marco": "Análisis territorial + TDA GEF adaptado", "fuenteIds": [19] },
+      { "tema": "Actores", "marco": "Análisis de actores ODI / PNUD", "fuenteIds": [15, 17] },
+      { "tema": "Brechas", "marco": "Gap analysis + diseño guiado por el problema", "fuenteIds": [21] },
+      { "tema": "Cambio", "marco": "Teoría del Cambio UNDG / PNUD, supuestos, PESTEL, riesgos e indicadores SMART", "fuenteIds": [9, 17] }
+    ],
+    "duplicaciones": "No hay duplicación en monitoreo georreferenciado ni en mediación institucionalizada: nadie lo hace. La única duplicación potencial es la vocería gremial (Sistema Producto / UNA): Polinizando respalda con evidencia, no sustituye la voz del gremio.",
+    "vacios": [
+      {
+        "categoria": "Vacío real",
+        "items": [
+          "Sin monitoreo sistemático y georreferenciado de mortandad",
+          "Sin compensación ni seguro por colmenas perdidas por fumigación de terceros"
+        ],
+        "nota": "Hueco estructural confirmado sin cobertura institucional.",
+        "fuenteIds": [21]
+      },
+      {
+        "categoria": "Vacío de información",
+        "items": [
+          "Certificación débil de pequeños (5 % nacional, no verificado en el Istmo)",
+          "Restauración de flora nativa (sin diagnóstico ecológico local)",
+          "Mediación solo parcial: ya hubo una mesa puntual en Tapanatepec"
+        ],
+        "nota": "Requiere levantamiento de línea base antes de prometer intervención.",
+        "fuenteIds": [14, 21]
+      },
+      {
+        "categoria": "No es vacío",
+        "items": [
+          "Falta de organización de fruticultores para MIP: sí existe Mangueros Unidos A.C."
+        ],
+        "nota": "Corrección expresa al documento original.",
+        "fuenteIds": [21]
+      }
+    ]
+  },
+  "barrerasDiferenciador": {
+    "barreras": [
+      {
+        "numero": 1,
+        "titulo": "Sin mandato",
+        "descripcion": "Ningún actor tiene mandato ni presupuesto para monitorear la mortandad de polinizadores."
+      },
+      {
+        "numero": 2,
+        "titulo": "Juez y parte",
+        "descripcion": "Sefader ejecuta la fumigación y sería el mediador: conflicto de roles estructural."
+      },
+      {
+        "numero": 3,
+        "titulo": "Sin seguro",
+        "descripcion": "El aseguramiento agropecuario no contempla colmenas perdidas por agroquímicos de terceros."
+      }
+    ],
+    "oportunidad": "Si se institucionaliza la sincronización de calendarios y se construye el monitoreo que hoy no existe, el corredor gana dos cosas: menos exposición aguda y, por primera vez, datos para decidir.",
+    "diferenciador": [
+      {
+        "funcion": "Vocería gremial apícola",
+        "quienCubre": "Sistema Producto / UNA",
+        "polinizando": "No duplica: respalda con evidencia"
+      },
+      {
+        "funcion": "Conservación de polinizadores nativos",
+        "quienCubre": "FAHHO (meliponas)",
+        "polinizando": "No duplica: foco en Apis mellifera comercial"
+      },
+      {
+        "funcion": "Apoyo técnico a fruticultores",
+        "quienCubre": "Mangueros Unidos A.C.",
+        "polinizando": "Colabora en el componente MIP (C4)"
+      },
+      {
+        "funcion": "Monitoreo georreferenciado de mortandad",
+        "quienCubre": "Nadie",
+        "polinizando": "Función central (Núcleo C2)"
+      },
+      {
+        "funcion": "Mediación permanente fruticultor-apicultor",
+        "quienCubre": "Nadie",
+        "polinizando": "Segunda función central (C1)"
+      }
+    ]
+  },
+  "teoriaCambio": {
+    "fases": [
+      {
+        "fase": "Fase 1",
+        "horizonte": "0 a 12 meses",
+        "hitos": [
+          "Mediación ad hoc a protocolo con calendario verificable",
+          "Testimonio a línea base georreferenciada",
+          "Diagnóstico de brechas BPPM"
+        ]
+      },
+      {
+        "fase": "Fase 2",
+        "horizonte": "12 a 24 meses",
+        "hitos": [
+          "Protocolo operando",
+          "Línea base medible",
+          "Decisión informada: certificar o no"
+        ]
+      },
+      {
+        "fase": "Fase 3",
+        "horizonte": "24 a 36 meses",
+        "hitos": [
+          "Factibilidad comercial condicionada a resultados",
+          "Mortandad comparada contra la línea base propia"
+        ]
+      }
+    ],
+    "componentes": [
+      {
+        "id": "C1",
+        "titulo": "C1 · Mediación",
+        "descripcion": "Formalizar el protocolo de la mesa de Tapanatepec, extenderlo a los 4 municipios restantes y fijar un calendario de aviso previo verificable (72 h). Con Sefader y Sistema Producto / UNA."
+      },
+      {
+        "id": "C2",
+        "titulo": "C2 · Monitoreo y evidencia (EL NÚCLEO)",
+        "esNucleo": true,
+        "descripcion": "Sistema de reporte georreferenciado de mortandad y línea base del Año 1, con el censo propio de apicultores de los 5 municipios."
+      },
+      {
+        "id": "C3",
+        "titulo": "C3 · Certificación",
+        "descripcion": "Diagnóstico de brechas de inocuidad y capacitación en Buenas Prácticas de Producción de Miel (BPPM), condicionada a demanda real."
+      },
+      {
+        "id": "C4",
+        "titulo": "C4 · MIP con fruticultores",
+        "descripcion": "Piloto voluntario de alternativas al malatión con Mangueros Unidos A.C.; posible piloto con los huertos orgánicos de Grupo Palenque."
+      },
+      {
+        "id": "C5",
+        "titulo": "C5 · Vínculo comercial (CONDICIONAL)",
+        "esCondicional": true,
+        "descripcion": "Explorar factibilidad con acopiadores solo tras línea base y certificación piloto. Si no hay comprador, C5 se detiene y C1–C2 conservan su valor."
+      }
+    ],
+    "outputs": [
+      {
+        "valor": "1",
+        "descripcion": "Protocolo formal de mediación, vigente en los 5 municipios",
+        "notaMetasPendientes": "Entregable directo verificable."
+      },
+      {
+        "valor": "100 %",
+        "descripcion": "De apicultores censados incorporados al sistema de monitoreo",
+        "notaMetasPendientes": "Sobre el universo censado en Fase 1."
+      },
+      {
+        "valor": "Por definir",
+        "descripcion": "Apicultores certificados BPPM, fruticultores del piloto MIP y colmenas bajo trazabilidad",
+        "notaMetasPendientes": "Metas a fijar tras el diagnóstico de Fase 2 y censo (referencia 5,850–8,853 colmenas)."
+      }
+    ],
+    "outcomes": [
+      {
+        "cambio": "Aviso de 72 h permite mover o proteger colmenas: baja la exposición",
+        "confianza": "D",
+        "etiquetaConfianza": "D · Inferencia razonable"
+      },
+      {
+        "cambio": "El registro sistemático sustituye el testimonio disperso: nace la línea base",
+        "confianza": "B",
+        "etiquetaConfianza": "B · Necesidad clara"
+      },
+      {
+        "cambio": "El piloto MIP logra adopción en huertos",
+        "confianza": "E",
+        "etiquetaConfianza": "E · Por comprobar"
+      },
+      {
+        "cambio": "La certificación abre acceso comercial",
+        "confianza": "B/E",
+        "etiquetaConfianza": "B nacional / E subregión"
+      },
+      {
+        "cambio": "La evidencia sostiene incidencia ante Sefader",
+        "confianza": "E",
+        "etiquetaConfianza": "E · Largo plazo"
+      }
+    ],
+    "esferas": {
+      "controlDirecto": "Diseño del monitoreo y calidad de la capacitación.",
+      "influencia": "Protocolo de mediación, adopción MIP, interés de acopiadores.",
+      "fueraDeControl": "Política fitosanitaria, clima, regulación internacional y financiamiento."
+    },
+    "impacto5a10Anios": "Un modelo documentado de convivencia fruticultor-apicultor en el oriente del Istmo, con evidencia propia de mortandad y, solo si las fases previas lo sustentan, un primer vínculo comercial diferenciado. La replicabilidad en Costa o Sierra Sur no es automática: allí el problema es otro (90 % de venta a granel) y exigiría un diagnóstico propio. Marco global: IPBES estima amenazadas hasta 40 % de las especies de abejas del mundo."
+  },
+  "supuestosRiesgos": {
+    "supuestos": [
+      {
+        "id": "S1",
+        "supuesto": "Sefader comparte la mediación con un tercero.",
+        "siFalla": "La ONG se concentra en C2, evidencia técnica independiente.",
+        "componentesAfectados": ["C1"]
+      },
+      {
+        "id": "S2",
+        "supuesto": "Mangueros Unidos colabora en el piloto MIP.",
+        "siFalla": "C4 se queda sin interlocutor; primera actividad: reunión exploratoria documentada.",
+        "componentesAfectados": ["C4"]
+      },
+      {
+        "id": "S3",
+        "supuesto": "Los apicultores censados reportan activamente.",
+        "siFalla": "Línea base sesgada; mitigación: retroalimentación útil, no solo extracción de datos.",
+        "componentesAfectados": ["C2"]
+      },
+      {
+        "id": "S4",
+        "supuesto": "Existe demanda que pague prima por miel certificada de esta subregión.",
+        "siFalla": "La Fase 3 queda exploratoria, nunca prometida.",
+        "componentesAfectados": ["C3", "C5"]
+      },
+      {
+        "id": "S5",
+        "supuesto": "El malatión sigue en uso durante el horizonte.",
+        "siFalla": "El diagnóstico se actualiza; C2 se reorienta al nuevo insumo.",
+        "componentesAfectados": ["C2", "C4"]
+      },
+      {
+        "id": "S6",
+        "supuesto": "Continuidad de financiamiento por al menos un ciclo agrícola-apícola completo.",
+        "siFalla": "Se prioriza C2, el núcleo de menor costo.",
+        "componentesAfectados": ["C1", "C3", "C4", "C5"]
+      }
+    ],
+    "pestel": [
+      { "factor": "Político", "detalle": "Conflicto de roles de Sefader", "componente": "C1", "fuenteIds": [14] },
+      { "factor": "Económico", "detalle": "Márgenes CEPAL: acopiador $0.5–1/kg, importador $5–7/kg", "componente": "C3", "fuenteIds": [1] },
+      { "factor": "Social", "detalle": "Mangueros Unidos A.C. ya existe en territorio", "componente": "C4", "fuenteIds": [21] },
+      { "factor": "Tecnológico", "detalle": "Drones de fumigación: precisión por explorar", "componente": "C1", "fuenteIds": [21] },
+      { "factor": "Ecológico", "detalle": "IPBES (hasta 40 % abejas amenazadas): marco global, no variable local", "componente": "Contexto", "fuenteIds": [10] },
+      { "factor": "Legal", "detalle": "Malatión restringido al aire libre en la UE desde 2018", "componente": "C4", "fuenteIds": [2] }
+    ],
+    "riesgos": [
+      { "riesgo": "Sefader no cede espacio de mediación", "probImpacto": "Media-alta / Alto", "planB": "Recursos a C2, monitoreo independiente" },
+      { "riesgo": "Fruticultores rechazan cambiar prácticas", "probImpacto": "No evaluable / Alto", "planB": "Medidas de menor fricción: horarios y aviso, no sustitución" },
+      { "riesgo": "Cambia el insumo o el método del programa", "probImpacto": "Media / Alto", "planB": "Monitoreo reorientado al nuevo insumo" },
+      { "riesgo": "No hay comprador con prima", "probImpacto": "Alta / Alto reputacional", "planB": "El valor queda en C1–C2, por diseño" },
+      { "riesgo": "Se reduce el financiamiento", "probImpacto": "Media / Alto", "planB": "Versión mínima viable: C1–C2" },
+      { "riesgo": "Sequía severa, dos temporadas", "probImpacto": "Media / Medio-alto", "planB": "Documentarla como variable concurrente, sin atribuir causalidad" },
+      { "riesgo": "Cambio de administración estatal", "probImpacto": "Media / Medio", "planB": "Convenio formal registrado, no solo relación personal" },
+      { "riesgo": "Pérdida de personal técnico clave", "probImpacto": "Media / Medio-alto", "planB": "Protocolos documentados y respaldo académico" }
+    ]
+  },
+  "indicadoresEstres": {
+    "kpis": [
+      { "clave": "KPI-E01", "indicador": "Protocolo de registro aprobado y vigente (Sí/No)", "ritmo": "Semestral", "meta": "Por definir tras línea base" },
+      { "clave": "KPI-E02", "indicador": "% de reportes con campos mínimos completos", "ritmo": "Trimestral", "meta": "Por definir tras línea base" },
+      { "clave": "KPI-E03", "indicador": "% de incidentes con verificación documentada", "ritmo": "Trimestral", "meta": "Por definir tras línea base" },
+      { "clave": "KPI-E04", "indicador": "Número de reuniones con acta y compromisos", "ritmo": "Trimestral", "meta": "Por definir tras línea base" },
+      { "clave": "KPI-E05", "indicador": "% de compromisos revisados en plazo (clave de OE-01)", "ritmo": "Trimestral", "meta": "Por definir tras línea base" },
+      { "clave": "KPI-E06", "indicador": "Participación por segmento y sexo, solo cuando sea seguro", "ritmo": "Por evento", "meta": "Por definir tras línea base" },
+      { "clave": "KPI-E07", "indicador": "% de participantes que consideran útil el mecanismo", "ritmo": "Semestral", "meta": "Por definir tras línea base" },
+      { "clave": "KPI-E08", "indicador": "Coste por actividad y desviación presupuestaria (clave de OE-04)", "ritmo": "Trimestral", "meta": "Por definir tras línea base" }
+    ],
+    "objetivosEstrategicos": [
+      { "clave": "OE-01", "titulo": "Coordinación y gobernanza" },
+      { "clave": "OE-02", "titulo": "Evidencia y monitoreo" },
+      { "clave": "OE-03", "titulo": "Agroecología y MIP" },
+      { "clave": "OE-04", "titulo": "Evidencia para escalar, modificar o detener" },
+      { "clave": "OE-05", "titulo": "Sostenibilidad institucional" },
+      { "clave": "OE-06", "titulo": "Sistema MEAL: 4 revisiones trimestrales + 1 revisión anual de la Teoría" }
+    ],
+    "reglaLineaBase": "Regla de la casa (hoja 17_MEAL_INDICADORES): sin línea base verificable, la meta se lee «Por definir tras línea base». La «reducción de mortalidad» no se usa como indicador de éxito hasta contar con método de medición y atribución apropiado.",
+    "escenariosEstres": [
+      {
+        "id": "E1_sefader",
+        "codigo": "E1",
+        "nombre": "Sefader rechaza la mediación",
+        "descripcion": "La autoridad estatal no cede espacio para mesa multiactor ni protocolo compartido.",
+        "categoriaPDF": "mas_disruptivo",
+        "impactoComponentes": { "C1": "se_rompe", "C2": "resiste", "C3": "se_adapta", "C4": "se_adapta", "C5": "se_adapta" },
+        "explicacion": "Es uno de los 2 escenarios más disruptivos: debilita C1 (mediación institucional), pero C2 (monitoreo independiente) resiste concentrando recursos en evidencia técnica."
+      },
+      {
+        "id": "E2_fruticultores",
+        "codigo": "E2",
+        "nombre": "Rechazo de fruticultores",
+        "descripcion": "Productores de mango rechazan cambiar prácticas o sustituir insumos.",
+        "categoriaPDF": "resiste_o_adapta",
+        "impactoComponentes": { "C1": "se_adapta", "C2": "resiste", "C3": "resiste", "C4": "se_adapta", "C5": "se_adapta" },
+        "explicacion": "Se adapta priorizando medidas de menor fricción: horarios nocturnos y aviso previo de 72 h, no sustitución inmediata. C2 resiste."
+      },
+      {
+        "id": "E3_cambio_insumo",
+        "codigo": "E3",
+        "nombre": "Cambio de insumo del programa",
+        "descripcion": "El programa fitosanitario sustituye el malatión por otro agroquímico o método.",
+        "categoriaPDF": "mas_disruptivo",
+        "impactoComponentes": { "C1": "se_adapta", "C2": "se_rompe", "C3": "se_adapta", "C4": "se_rompe", "C5": "se_adapta" },
+        "explicacion": "Es el segundo escenario más disruptivo: exige nuevo diagnóstico y reorientar variables de C2 y piloto MIP C4 al nuevo insumo."
+      },
+      {
+        "id": "E4_linea_base_menor",
+        "codigo": "E4",
+        "nombre": "Línea base menor al testimonio",
+        "descripcion": "La medición propia resulta significativamente inferior al testimonio de «hasta 50 %» de 2017.",
+        "categoriaPDF": "resiste_o_adapta",
+        "impactoComponentes": { "C1": "resiste", "C2": "resiste", "C3": "resiste", "C4": "se_adapta", "C5": "resiste" },
+        "explicacion": "La Teoría resiste: precisamente porque no se usó el testimonio como meta ni dato oficial, medir la realidad permite recalibrar."
+      },
+      {
+        "id": "E5_financiamiento_50",
+        "codigo": "E5",
+        "nombre": "Financiamiento −50 %",
+        "descripcion": "Recorte del 50 % sobre el presupuesto solicitado (como ocurrió en la asignación MIP).",
+        "categoriaPDF": "resiste_o_adapta",
+        "impactoComponentes": { "C1": "resiste", "C2": "resiste", "C3": "se_adapta", "C4": "se_adapta", "C5": "se_adapta" },
+        "explicacion": "Se adapta a versión mínima viable (C1–C2) ajustando alcance y niveles de esfuerzo sin sacrificar el núcleo C2."
+      },
+      {
+        "id": "E6_sequia",
+        "codigo": "E6",
+        "nombre": "Sequía severa (dos temporadas)",
+        "descripcion": "Evento climático prolongado que reduce floración y debilita colmenas independientemente del malatión.",
+        "categoriaPDF": "resiste_o_adapta",
+        "impactoComponentes": { "C1": "resiste", "C2": "se_adapta", "C3": "se_adapta", "C4": "se_adapta", "C5": "se_adapta" },
+        "explicacion": "C2 se adapta documentando la sequía como variable concurrente para no atribuir causalidad falsa."
+      },
+      {
+        "id": "E7_cambio_regulatorio",
+        "codigo": "E7",
+        "nombre": "Cambio regulatorio",
+        "descripcion": "Nueva normativa fitosanitaria o de inocuidad modifica las reglas de aplicación o exportación.",
+        "categoriaPDF": "resiste_o_adapta",
+        "impactoComponentes": { "C1": "se_adapta", "C2": "resiste", "C3": "se_adapta", "C4": "se_adapta", "C5": "se_adapta" },
+        "explicacion": "El protocolo y los criterios técnicos se ajustan al marco vigente; C2 conserva la trazabilidad de incidentes."
+      },
+      {
+        "id": "E8_cambio_administracion",
+        "codigo": "E8",
+        "nombre": "Cambio de administración estatal",
+        "descripcion": "Relevo en Sefader o autoridades municipales durante el ciclo 2026–2028.",
+        "categoriaPDF": "resiste_o_adapta",
+        "impactoComponentes": { "C1": "se_adapta", "C2": "resiste", "C3": "resiste", "C4": "se_adapta", "C5": "resiste" },
+        "explicacion": "Se mitiga mediante convenios formales registrados y actas documentadas, no solo relaciones personales."
+      },
+      {
+        "id": "E9_perdida_personal",
+        "codigo": "E9",
+        "nombre": "Pérdida de personal técnico clave",
+        "descripcion": "Salida de responsable territorial o MEAL durante la ejecución.",
+        "categoriaPDF": "resiste_o_adapta",
+        "impactoComponentes": { "C1": "se_adapta", "C2": "se_adapta", "C3": "se_adapta", "C4": "se_adapta", "C5": "resiste" },
+        "explicacion": "Se adapta con protocolos documentados, capacitación cruzada, plan de sucesión y respaldo académico."
+      },
+      {
+        "id": "E10_sin_comprador",
+        "codigo": "E10",
+        "nombre": "Sin comprador con prima",
+        "descripcion": "Ningún acopiador paga prima diferenciada por miel certificada del Istmo oriente.",
+        "categoriaPDF": "resiste_o_adapta",
+        "impactoComponentes": { "C1": "resiste", "C2": "resiste", "C3": "se_adapta", "C4": "resiste", "C5": "se_rompe" },
+        "explicacion": "Solo se rompe C5 (vínculo comercial condicional). Por diseño, el valor permanece íntegro en C1 y C2."
+      }
+    ],
+    "lecturaHonesta": "Resiste o se adapta (8): rechazo de fruticultores, línea base menor al testimonio, financiamiento −50 %, sequía, cambio regulatorio, cambio de administración, pérdida de personal y sin comprador (solo se rompe C5). Los dos más disruptivos: que Sefader rechace la mediación (E1, debilita C1) y que el programa cambie de insumo (E3, exige nuevo diagnóstico). La Teoría no gana 10 de 10: su núcleo, C2, resiste o se adapta en 9 de 10."
+  },
+  "fuentesOxford": [
+    { "id": 1, "citaOxford": "Alvarado, J., González Mata, E. y Pérez Ramírez, A., Fortalecimiento de la cadena de valor de la miel en la Costa y la Mixteca de Oaxaca (Santiago de Chile: CEPAL, LC/TS.2026/24, 2026).", "documento": "diagnostico", "secciones": ["M1.4 TDA", "M1.5 Actores", "M1.8 Impacto", "M1.9 PESTEL"] },
+    { "id": 2, "citaOxford": "Comisión Europea, Reglamento de Ejecución (UE) 2018/1495 y Reglamento de Ejecución (UE) 2023/689, sobre la sustancia activa malatión (Bruselas: Comisión Europea, 2018 y 2023).", "documento": "diagnostico", "secciones": ["M1.9 PESTEL", "M2.7 POA Año 3"] },
+    { "id": 3, "citaOxford": "El Informador, «Oaxaca: por primera vez, 3 mil trabajadores de empacadoras de mango contarán con IMSS», 7 de marzo de 2023.", "documento": "diagnostico", "secciones": ["M1.3 Geografía (Chahuites)"] },
+    { "id": 4, "citaOxford": "El Universal, «Senasica cancela la exportación de 250 toneladas de mango de 26 huertos del Istmo», 10 de marzo de 2026.", "documento": "diagnostico", "secciones": ["M1.1 Problema", "M1.4 TDA", "M1.5 Actores (SENASICA)"] },
+    { "id": 5, "citaOxford": "El Universal Oaxaca, «Plaguicida usado en huertas de mango está matando abejas en el oriente del Istmo», 8 de marzo de 2026.", "documento": "diagnostico", "secciones": ["M0 Portada", "M1.1 Problema", "M1.4 TDA", "M1.5 Actores"] },
+    { "id": 6, "citaOxford": "El Universal Oaxaca, «Uso de plaguicida altamente tóxico desata daño ambiental en Oaxaca; arrasa abejas y perdura años», 27 de marzo de 2026.", "documento": "diagnostico", "secciones": ["M1.1 Problema", "M1.4 TDA"] },
+    { "id": 7, "citaOxford": "FAO, The State of the World's Biodiversity for Food and Agriculture - In Brief (Roma: FAO, 2019) [referencia de estilo visual].", "documento": "diagnostico", "secciones": ["Estilo editorial"] },
+    { "id": 8, "citaOxford": "Fundación Alfredo Harp Helú Oaxaca, «Abejas», fahho.mx, consultado en septiembre de 2026.", "documento": "diagnostico", "secciones": ["M1.5 Actores (FAHHO)"] },
+    { "id": 9, "citaOxford": "Grupo de las Naciones Unidas para el Desarrollo (UNDG), UNDAF Companion Guidance: Theory of Change (Nueva York: UNDG, s.f.).", "documento": "diagnostico", "secciones": ["M1.6 Método", "M1.8 Teoría del Cambio"] },
+    { "id": 10, "citaOxford": "IPBES, Resumen para responsables de formular políticas de la evaluación temática sobre polinizadores, polinización y producción de alimentos (IPBES/4/19, 2016).", "documento": "diagnostico", "secciones": ["M1.8 Impacto", "M1.9 PESTEL"] },
+    { "id": 11, "citaOxford": "La Jornada, «En declive, la apicultura en el Istmo, por pesticidas y cambio climático», 29 de enero de 2017.", "documento": "diagnostico", "secciones": ["M0 Portada", "M1.1 Testimonio 50 %", "M1.5 Actores"] },
+    { "id": 12, "citaOxford": "Martínez, A. y otros, «Cadena productiva del mango en la zona oriente del Istmo de Tehuantepec», Revista Mexicana de Agronegocios (SciELO, 2023).", "documento": "diagnostico", "secciones": ["M1.3 Geografía", "M1.4 TDA", "M1.5 Actores"] },
+    { "id": 13, "citaOxford": "NVI Noticias, «San Pedro Tapanatepec, mayor productor de mango de exportación», 30 de agosto de 2024 (datos EMEX A.C., 2023-2024).", "documento": "diagnostico", "secciones": ["M0 Cifras", "M1.1 Tiempo", "M1.3 Geografía", "M1.4 TDA"] },
+    { "id": 14, "citaOxford": "Oaxaca Entrelíneas, «Concilian conflicto entre apicultores y mangueros en Tapanatepec», s.f.", "documento": "diagnostico", "secciones": ["M1.1 Tiempo", "M1.5 Sefader", "M1.6 Vacíos", "M1.9 PESTEL"] },
+    { "id": 15, "citaOxford": "ODI, Tools for Policy Impact: A Handbook for Researchers, sección 7, Stakeholder Analysis (Londres: ODI, s.f.).", "documento": "diagnostico", "secciones": ["M1.5 Actores", "M1.6 Método"] },
+    { "id": 16, "citaOxford": "Página 3, «A pesar de la pandemia y el cambio climático, el cultivo de mango reactiva la economía de Tapanatepec», 28 de abril de 2022.", "documento": "diagnostico", "secciones": ["M1.3 Geografía"] },
+    { "id": 17, "citaOxford": "PNUD, Institutional and Context Analysis Guidance Note; Stakeholder Engagement Plan Guidance; Evaluation Guidelines (Nueva York: PNUD, revisión de junio de 2021).", "documento": "diagnostico", "secciones": ["M1.5 Actores", "M1.6 Método"] },
+    { "id": 18, "citaOxford": "PMA (WFP), Targeting and Prioritization: Operational Guidance Note, VAM Resources (Roma: PMA, s.f.).", "documento": "diagnostico", "secciones": ["M1.2 Población", "M1.6 Método"] },
+    { "id": 19, "citaOxford": "PNUD / GEF IW:LEARN, Transboundary Diagnostic Analysis (ORASECOM) y Water Knowledge Hub, «Transboundary Diagnostic Analysis», s.f.", "documento": "diagnostico", "secciones": ["M1.4 TDA", "M1.6 Método"] },
+    { "id": 20, "citaOxford": "Polinizando Oaxaca A.C., Hoja de cálculo del Sistema de Procuración de Fondos (ID 1Ygt0uXS9JUXpTWteaSCB7MyV_H7IJJr71x9wtTVrJvE), hojas 02, POA1-POA3, 07 y 17, consultada el 27 de noviembre y 3 de diciembre de 2026.", "documento": "diagnostico", "secciones": ["M0 Portada", "M1.10 Indicadores", "M1.11 Financiamiento", "M2.7 POA", "M3.5 Sistema"] },
+    { "id": 21, "citaOxford": "Polinizando Oaxaca A.C., Diagnóstico de Ecosistema, Análisis Diagnóstico Transfronterizo y Teoría del Cambio (septiembre de 2026); Entregables Integrales - Planeación y Gestión (octubre de 2026); Formato de Presentación de Propuesta Técnica, Proyecto MIP en Mango, firmado el 17 de noviembre de 2026.", "documento": "diagnostico", "secciones": ["M1.1", "M1.2", "M1.3", "M1.5", "M1.6", "M1.11", "M3.2 MIP"] },
+    { "id": 22, "citaOxford": "INEGI, Censo Agropecuario 2022 y Censo de Población y Vivienda 2020 (Aguascalientes: INEGI), citados vía las fuentes secundarias del Diagnóstico; desagregación pendiente de validación.", "documento": "diagnostico", "secciones": ["M1.2 Población (San Francisco del Mar / Oaxaca 113,241 colmenas)"] }
+  ]
+}
